@@ -19,12 +19,12 @@
 :root{--lt:block;--dk:none;--hl:none;--hd:block;--washi:#FAF8F4;--ink:#1C1C1C;--red:#B7282E;--g1:#F1EEE8;--g2:#E7E2D9;--g3:#DCD6CB;--muted:#6B6B6B;--sub:#3A3A3A}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--washi);color:var(--ink)}
-body{font-family:'Inter','Noto Sans TC',system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{font-family:'Inter','Noto Sans TC',system-ui,sans-serif;font-size:16.5px;line-height:1.5;-webkit-font-smoothing:antialiased}
 button,input,textarea,select{font:inherit;color:inherit}
 button{cursor:pointer}
 .app{max-width:480px;margin:0 auto;min-height:100dvh;padding:0 24px calc(112px + env(safe-area-inset-bottom))}
 .serif{font-family:'Noto Serif TC',serif;font-weight:300}
-.cap{font-size:15px;letter-spacing:.04em;font-weight:500}
+.cap{font-size:16.5px;letter-spacing:.04em;font-weight:500}
 .muted{color:var(--muted)}
 .num{font-variant-numeric:tabular-nums}
 .row{display:flex;align-items:center}
@@ -32,18 +32,18 @@ button{cursor:pointer}
 .iconbtn{width:44px;height:44px;border:none;background:transparent;display:flex;align-items:center;justify-content:center;border-radius:50%;flex-shrink:0}
 .iconbtn.soft{background:var(--g1)}
 .iconbtn:disabled{color:#BDB6A8;cursor:default}
-.link{border:none;background:transparent;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+.link{border:none;background:transparent;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-size:15.5px}
 h1.title{margin:0;font-size:34px;letter-spacing:-.02em}
 .big{font-size:56px;letter-spacing:-.04em;line-height:1.05}
 .sec{margin-top:28px}
 .sec-h{display:flex;justify-content:space-between;align-items:baseline}
 .bar{position:relative;height:2px;background:var(--g2);margin-top:14px}
 .bar i{position:absolute;left:0;top:0;height:2px;background:var(--red);transition:width 1s ease}
-.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;font-size:12px;color:var(--muted);letter-spacing:.08em}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;font-size:14px;color:var(--muted);letter-spacing:.08em}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:2px;margin-top:6px}
 .cell{position:relative;height:50px;border:none;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:0;transition:transform .2s}
 .cell:active{transform:scale(.9)}
-.cell .d{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-variant-numeric:tabular-nums;transition:background .5s ease,color .5s ease}
+.cell .d{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16.5px;font-variant-numeric:tabular-nums;transition:background .5s ease,color .5s ease}
 .cell.today .d{width:36px;height:36px;background:var(--red);color:#fff;font-weight:500}
 .cell.past .d{color:var(--sub)}
 .cell .mks{display:flex;gap:2px;height:9px;margin-top:-3px}
@@ -52,7 +52,7 @@ h1.title{margin:0;font-size:34px;letter-spacing:-.02em}
 .cell.on .d{background:var(--ink);color:var(--washi);animation:ink .5s ease-out}
 .cell.today.on .d{background:var(--ink);box-shadow:0 0 0 2px var(--red)}
 .cell.fresh .d{animation:ink 1.1s ease-out}
-.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:12px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:14px;color:var(--muted)}
 .legend span{display:flex;align-items:center;gap:5px}
 .pr{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--g2)}
 .pr .dd{width:42px;text-align:center}
@@ -61,37 +61,37 @@ h1.title{margin:0;font-size:34px;letter-spacing:-.02em}
 .chk::before{content:'';position:absolute;inset:-6px}
 .chk.done{background:var(--ink);color:var(--washi)}
 .chk.done svg{animation:pop .25s ease-out}
-.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:var(--g1);color:var(--sub)}
+.tag{display:inline-block;font-size:14px;padding:1px 8px;border-radius:10px;background:var(--g1);color:var(--sub)}
 .tag.red{background:transparent;color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
 nav.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;height:calc(78px + env(safe-area-inset-bottom));padding:0 24px env(safe-area-inset-bottom);display:flex;align-items:center;justify-content:space-between;background:var(--washi);border-top:1px solid var(--g2);z-index:10}
 .tabs .t{display:flex;gap:28px}
-.tabs a{display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0;font-size:15px;color:var(--muted);text-decoration:none}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0;font-size:16.5px;color:var(--muted);text-decoration:none}
 .tabs a i{width:4px;height:4px;border-radius:50%;display:block}
 .tabs a.on{color:var(--ink);font-weight:500}
 .tabs a.on i{background:var(--red)}
-.fab{height:52px;padding:0 20px 0 16px;gap:6px;font-size:15px;font-weight:500;border-radius:26px;border:none;background:var(--ink);color:var(--washi);display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.fab{height:52px;padding:0 20px 0 16px;gap:6px;font-size:16.5px;font-weight:500;border-radius:26px;border:none;background:var(--ink);color:var(--washi);display:flex;align-items:center;justify-content:center;transition:transform .2s}
 .fab:active{transform:scale(.92)}
-.pl{min-height:38px;padding:0 15px;border-radius:19px;border:1px solid var(--g3);background:var(--washi);display:inline-flex;align-items:center;gap:8px;font-size:14px;transition:background .5s ease,color .5s ease}
+.pl{min-height:38px;padding:0 15px;border-radius:19px;border:1px solid var(--g3);background:var(--washi);display:inline-flex;align-items:center;gap:8px;font-size:15.5px;transition:background .5s ease,color .5s ease}
 .pl.on{background:var(--ink);color:var(--washi);border-color:var(--ink)}
 .pl.dash{border-style:dashed}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);background:var(--g1);border-radius:22px;padding:3px;margin-top:10px}
-.seg button{height:38px;border:none;border-radius:19px;background:transparent;color:var(--sub);font-size:14px;transition:background .5s ease,color .5s ease}
+.seg button{height:38px;border:none;border-radius:19px;background:transparent;color:var(--sub);font-size:15.5px;transition:background .5s ease,color .5s ease}
 .seg button.on{background:var(--ink);color:var(--washi)}
 .seg.sm{width:150px;margin-top:0}
-.seg.sm button{height:32px;font-size:13px}
-.lb{display:block;font-size:17px;color:var(--ink);font-weight:500}
-.hint{display:block;font-size:13px;color:var(--muted);margin-top:14px}
-.st{width:40px;height:40px;border-radius:50%;border:1px solid var(--g3);background:var(--washi);font-size:18px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.seg.sm button{height:32px;font-size:14.5px}
+.lb{display:block;font-size:18px;color:var(--ink);font-weight:500}
+.hint{display:block;font-size:14.5px;color:var(--muted);margin-top:14px}
+.st{width:40px;height:40px;border-radius:50%;border:1px solid var(--g3);background:var(--washi);font-size:19px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .st:active{transform:scale(.9)}
 .box{background:var(--g1);border-radius:16px;padding:14px;margin-top:10px}
-.tc{height:48px;border-radius:14px;border:1px solid var(--g3);background:var(--washi);display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px;font-variant-numeric:tabular-nums;transition:background .5s ease,color .5s ease}
+.tc{height:48px;border-radius:14px;border:1px solid var(--g3);background:var(--washi);display:flex;align-items:center;justify-content:center;gap:6px;font-size:16.5px;font-variant-numeric:tabular-nums;transition:background .5s ease,color .5s ease}
 .tc.on{background:var(--ink);color:var(--washi);border-color:var(--ink)}
 .tc.add{border-style:dashed;color:var(--sub)}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
 .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
 .kb{height:52px;border:none;border-radius:14px;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transition:background .5s ease,color .5s ease}
-.kb span{font-size:12px}
+.kb span{font-size:14px}
 .kb.on{background:var(--ink);color:var(--washi)}
 .kg.hide .kb{height:52px}.kg.hide .kb span{display:none}
 .sw{display:flex;align-items:center;gap:8px;min-height:44px;border:none;background:transparent;padding:0}
@@ -103,13 +103,13 @@ input.tx::placeholder{color:#8C8C8C}
 .field{width:100%;height:44px;border:1px solid var(--g3);background:var(--washi);border-radius:12px;padding:0 12px;outline:none}
 textarea.field{height:80px;padding:10px 12px;resize:vertical}
 .field:focus,input.tx:focus{border-color:var(--ink)}
-.go{width:100%;height:56px;border-radius:28px;border:none;background:var(--ink);color:var(--washi);font-size:15px;font-weight:500;display:flex;align-items:center;justify-content:center;transition:transform .2s,background .5s}
+.go{width:100%;height:56px;border-radius:28px;border:none;background:var(--ink);color:var(--washi);font-size:16.5px;font-weight:500;display:flex;align-items:center;justify-content:center;transition:transform .2s,background .5s}
 .go:active{transform:scale(.98)}
 .go.off{background:var(--g2);color:var(--muted)}
 .go.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 .go.danger{background:var(--red);color:#fff}
 .card{background:var(--ink);color:var(--washi);border-radius:22px;padding:20px 22px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
-.card .k{color:#E07A7E;font-size:13px;letter-spacing:.08em}
+.card .k{color:#E07A7E;font-size:14.5px;letter-spacing:.08em}
 .case{border-top:1px solid var(--g2)}
 .case>button{width:100%;display:flex;align-items:center;gap:14px;padding:18px 0;border:none;background:transparent;text-align:left}
 .case .chev{transition:transform .6s ease}
@@ -117,7 +117,7 @@ textarea.field{height:80px;padding:10px 12px;resize:vertical}
 .det{padding:0 0 22px;animation:ink .7s ease-out}
 .stat{background:var(--g1);border-radius:14px;padding:14px}
 .sqs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:6px}
-.sq{height:34px;border-radius:6px;background:var(--g1);display:flex;align-items:center;justify-content:center;font-size:12px;color:#8C8C8C;font-variant-numeric:tabular-nums}
+.sq{height:34px;border-radius:6px;background:var(--g1);display:flex;align-items:center;justify-content:center;font-size:14px;color:#8C8C8C;font-variant-numeric:tabular-nums}
 .sq.w{background:var(--ink);color:var(--washi);font-weight:500;animation:pop .45s ease-out both}
 button.sq{border:none;padding:0;cursor:pointer}
 .sq.t{background:var(--washi);color:var(--red);font-weight:500;box-shadow:inset 0 0 0 1.5px var(--red)}
@@ -130,26 +130,26 @@ button.sq{border:none;padding:0;cursor:pointer}
 .bc.cur i{background:var(--red)}
 .bc.fut i{background:transparent;border:1px dashed #BDB6A8;border-bottom:none}
 .avg{position:absolute;left:0;right:0;border-top:1.5px dashed #9E9E9E;pointer-events:none;transition:bottom 1s ease}
-.avg span{position:absolute;right:0;top:3px;font-size:12px;color:var(--ink);font-variant-numeric:tabular-nums}
+.avg span{position:absolute;right:0;top:3px;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}
 .ml{display:flex;gap:6px;margin-top:6px}
-.ml span{flex:1;text-align:center;font-size:12px;color:var(--muted)}
+.ml span{flex:1;text-align:center;font-size:14px;color:var(--muted)}
 .it{width:100%;min-height:60px;display:flex;align-items:center;gap:14px;border:none;border-top:1px solid var(--g2);background:transparent;padding:0;text-align:left}
 .it:last-child{border-bottom:1px solid var(--g2)}
-.it .f{flex:1;font-size:15px}
+.it .f{flex:1;font-size:16.5px}
 .scrim{position:fixed;inset:0;background:rgba(28,28,28,.38);z-index:30;display:flex;align-items:flex-end;justify-content:center;animation:fade .4s ease}
 .scrim.center{align-items:center;padding:24px}
 .sheet{width:100%;max-width:480px;max-height:94dvh;overflow-y:auto;background:var(--washi);border-radius:28px 28px 0 0;padding:10px 20px calc(24px + env(safe-area-inset-bottom));animation:rise .55s cubic-bezier(.2,.8,.2,1)}
 .scrim.center .sheet{border-radius:22px;max-width:360px;padding:22px;animation:ink .5s ease-out}
 .grab{width:36px;height:4px;border-radius:2px;background:var(--g3);margin:0 auto 6px}
-.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--washi);border-radius:14px;padding:10px 14px;display:flex;gap:14px;align-items:center;font-size:13px;z-index:50;animation:ink .6s ease-out}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--washi);border-radius:14px;padding:10px 14px;display:flex;gap:14px;align-items:center;font-size:14.5px;z-index:50;animation:ink .6s ease-out}
 .toast button{border:none;background:transparent;color:var(--washi);text-decoration:underline;text-underline-offset:3px;min-height:32px;padding:0}
 .empty{border-radius:18px;display:flex;align-items:center;justify-content:center;padding:28px 16px;margin-top:14px;animation:ink 1s ease-out}
 .empty>div{background:var(--washi);padding:14px 22px;border-radius:14px;text-align:center}
-.float{position:absolute;right:0;top:30px;font-size:15px;font-weight:500;color:var(--red);animation:floatup 2s ease-out forwards;pointer-events:none}
+.float{position:absolute;right:0;top:30px;font-size:16.5px;font-weight:500;color:var(--red);animation:floatup 2s ease-out forwards;pointer-events:none}
 .ink{animation:ink .8s ease-out}
 .slideL{animation:slideL .8s ease}.slideR{animation:slideR .8s ease}
 .dline{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--g2)}
-.err{color:var(--red);font-size:13px;margin-top:6px;min-height:16px}
+.err{color:var(--red);font-size:14.5px;margin-top:6px;min-height:16px}
 @keyframes ink{0%{opacity:0;filter:blur(3px);transform:scale(.92)}100%{opacity:1;filter:none;transform:none}}
 @keyframes pop{0%{opacity:0;transform:scale(.6)}100%{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -168,23 +168,23 @@ button.sq{border:none;padding:0;cursor:pointer}
 .mini .in{position:relative;padding:4px 0 6px}
 .toprow{display:flex;justify-content:space-between;align-items:center;min-height:52px}
 .toprow h1{margin:0;font-size:26px}
-.addbtn{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--ink);background:var(--washi);display:inline-flex;align-items:center;gap:6px;font-size:14px}
+.addbtn{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--ink);background:var(--washi);display:inline-flex;align-items:center;gap:6px;font-size:15.5px}
 .sheet{padding-top:0}
 .sh-head{position:sticky;top:0;z-index:3;background:var(--washi);margin:0 -20px;padding:10px 20px 8px;display:flex;flex-direction:column}
 .sh-head.line{box-shadow:0 1px 0 var(--g2)}
 .sh-foot{position:sticky;bottom:calc(-24px - env(safe-area-inset-bottom));z-index:3;background:var(--washi);margin:16px -20px calc(-24px - env(safe-area-inset-bottom));padding:12px 20px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 var(--g2)}
 /* time input */
-input.time{height:46px;border:1px solid var(--g3);border-radius:12px;background:var(--washi);padding:0 10px;font-family:'Noto Serif TC',serif;font-size:19px;font-variant-numeric:tabular-nums;width:100%;min-width:0;text-align:center;-webkit-appearance:none;appearance:none}
+input.time{height:46px;border:1px solid var(--g3);border-radius:12px;background:var(--washi);padding:0 10px;font-family:'Noto Serif TC',serif;font-size:20px;font-variant-numeric:tabular-nums;width:100%;min-width:0;text-align:center;-webkit-appearance:none;appearance:none}
 input.time:focus{outline:none;border-color:var(--ink)}
 .trow{display:grid;grid-template-columns:minmax(0,1fr) 14px minmax(0,1fr);gap:6px;align-items:center}
 .trow>span{text-align:center;color:var(--muted)}
 .prow{display:grid;grid-template-columns:minmax(0,1fr) 14px minmax(0,1fr) 92px 32px;gap:6px;align-items:center;padding:6px 0}
-.money{height:46px;border:1px solid var(--g3);border-radius:12px;background:var(--washi);padding:0 8px;text-align:right;font-variant-numeric:tabular-nums;width:100%;min-width:0;font-size:16px}
+.money{height:46px;border:1px solid var(--g3);border-radius:12px;background:var(--washi);padding:0 8px;text-align:right;font-variant-numeric:tabular-nums;width:100%;min-width:0;font-size:17px}
 .money:focus{outline:none;border-color:var(--ink)}
 .step-t{display:flex;align-items:center;gap:8px;margin-top:22px}
-.step-t b{width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--washi);font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:500;flex-shrink:0}
-.step-t span{font-size:15px;font-weight:500}
-.desc{font-size:13px;color:var(--muted);margin:4px 0 0 30px}
+.step-t b{width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--washi);font-size:14px;display:flex;align-items:center;justify-content:center;font-weight:500;flex-shrink:0}
+.step-t span{font-size:16.5px;font-weight:500}
+.desc{font-size:14.5px;color:var(--muted);margin:4px 0 0 30px}
 .result{margin-top:10px;padding:12px 14px;border-radius:14px;background:var(--g1);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .card input.cname{width:100%;background:transparent;border:none;border-bottom:1px solid rgba(250,248,244,.35);color:var(--washi);font-family:'Noto Serif TC',serif;font-size:28px;font-weight:300;padding:2px 0 4px;outline:none;border-radius:0}
 .card input.cname::placeholder{color:rgba(250,248,244,.5)}
@@ -201,49 +201,49 @@ input.time:focus{outline:none;border-color:var(--ink)}
 .art.sm{transform:scale(.72);height:110px;margin-top:-6px}
 @keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(3px,-4px) rotate(4deg)}}
 .blank-state{text-align:center;padding:26px 0 8px;animation:ink 1s ease-out}
-.blank-state .t{font-family:'Noto Serif TC',serif;font-size:19px;margin-top:8px}
-.blank-state .s{font-size:13px;color:var(--muted);margin-top:4px}
+.blank-state .t{font-family:'Noto Serif TC',serif;font-size:20px;margin-top:8px}
+.blank-state .s{font-size:14.5px;color:var(--muted);margin-top:4px}
 .edit{background:var(--g1);border-radius:16px;padding:14px;margin:4px 0 12px;animation:ink .5s ease-out}
 .dline.tap{cursor:pointer}
 .still .ink,.still .edit,.still .blank-state{animation:none}
 @keyframes tick{0%{transform:translateY(0)}40%{transform:translateY(-4px) scale(1.1)}100%{transform:none}}
 .tick{animation:tick .4s ease-out}
-.rl{display:block;margin-top:3px;color:var(--ink);font-size:13px}
+.rl{display:block;margin-top:3px;color:var(--ink);font-size:14.5px}
 .rl:empty{display:none}
-/* 字級規則：不低於 12px；灰色說明 13px；內文 15px；區塊標題 17px；彈出頁標題 24px */
-[style*="font-size:10px"],[style*="font-size:11px"]{font-size:12px!important}
-[style*="font-size:12px"]{font-size:13px!important}
-.chip{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--g3);background:var(--washi);font-size:13px}
+/* 字級規則（r14 全站放大）：不低於 13px；灰色說明 14.5px；內文 16.5px；區塊標題 18px；彈出頁標題 24px */
+.chip{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--g3);background:var(--washi);font-size:14.5px}
 .chip.on{background:var(--ink);color:var(--washi);border-color:var(--ink)}
-.tpick{position:relative;height:46px;border:1px solid var(--g3);border-radius:12px;background:var(--washi);display:flex;align-items:center;justify-content:center;font-size:17px;cursor:pointer;min-width:0}
-.tpick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;font-size:16px;border:none;padding:0;margin:0}
+.tpick{position:relative;height:46px;border:1px solid var(--g3);border-radius:12px;background:var(--washi);display:flex;align-items:center;justify-content:center;font-size:18px;cursor:pointer;min-width:0}
+.tpick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;font-size:17px;border:none;padding:0;margin:0}
+/* r14：iPhone 的 showPicker() 對時間欄位沒反應 → iOS 改讓手指直接點到透明的 input，由系統開滾輪（捲動手勢 iOS 本來就不會開） */
+html.ios .tpick input{pointer-events:auto}
 .tpick:focus-within{border-color:var(--ink);box-shadow:0 0 0 2px rgba(28,28,28,.08)}
-.trow>span{font-size:13px}
+.trow>span{font-size:14.5px}
 .mbox{position:relative;display:block;min-width:0}
 .mbox .money{padding-right:28px}
-.mbox span{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:13px;color:var(--muted);pointer-events:none}
+.mbox span{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:14.5px;color:var(--muted);pointer-events:none}
 .prow{grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr) 104px 32px}
-.prow>span{font-size:13px}
+.prow>span{font-size:14.5px}
 body.has-sheet .toast{bottom:auto;top:calc(env(safe-area-inset-top) + 14px)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .pl{white-space:nowrap;flex-shrink:0}
 .chip{white-space:nowrap}
 .chip.dash{border-style:dashed;color:var(--sub)}
-.sl{font-size:15px;font-weight:500;margin-top:18px}
+.sl{font-size:16.5px;font-weight:500;margin-top:18px}
 .lbr{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.ib{width:22px;height:22px;border-radius:50%;border:1px solid var(--g3);background:transparent;color:var(--muted);font:italic 400 13px/1 'Noto Serif TC',serif;display:inline-flex;align-items:center;justify-content:center;padding:0;margin-left:auto;position:relative;flex-shrink:0}
+.ib{width:22px;height:22px;border-radius:50%;border:1px solid var(--g3);background:transparent;color:var(--muted);font:italic 400 14.5px/1 'Noto Serif TC',serif;display:inline-flex;align-items:center;justify-content:center;padding:0;margin-left:auto;position:relative;flex-shrink:0}
 .ib::before{content:'';position:absolute;inset:-11px}
 .ib[aria-expanded="true"]{background:var(--ink);color:var(--washi);border-color:var(--ink)}
-.infobox{font-size:13px;color:var(--sub);background:var(--g1);border-radius:12px;padding:10px 12px;margin-top:8px;animation:ink .4s ease-out}
+.infobox{font-size:14.5px;color:var(--sub);background:var(--g1);border-radius:12px;padding:10px 12px;margin-top:8px;animation:ink .4s ease-out}
 .still .infobox{animation:none}
 .arow{display:flex;align-items:center;gap:8px;margin-top:8px}
-.arow .an{flex:1;min-width:0;font-size:15px}
+.arow .an{flex:1;min-width:0;font-size:16.5px}
 .arow .mbox{width:108px;flex-shrink:0}
 .iconbtn.sm{width:36px;height:36px}
 .mbox.u2 .money{padding-right:46px}
 .hrr{display:grid;grid-template-columns:34px minmax(0,1fr) 98px;gap:6px;align-items:center}
-.hrr .hl{font-size:14px}
-.hrr .tpick{height:42px;font-size:16px}
+.hrr .hl{font-size:15.5px}
+.hrr .tpick{height:42px;font-size:17px}
 .hrr .trow{grid-template-columns:minmax(0,1fr) 12px minmax(0,1fr);gap:3px}
 .result>span:first-child{flex:1;min-width:0}
 .result>span:last-child{white-space:nowrap;flex-shrink:0}
@@ -253,7 +253,7 @@ textarea.field{display:block}
 /* 第五輪：全站統一方形小圓角、較低的高度 */
 .pl{min-height:34px;border-radius:8px;padding:0 12px}
 .chip{min-height:34px;border-radius:8px;padding:0 12px}
-.chip.q{flex:1;padding:0 2px;font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+.chip.q{flex:1;padding:0 2px;font-size:14.5px;display:inline-flex;align-items:center;justify-content:center}
 .addbtn{min-height:34px;border-radius:8px}
 .seg{border-radius:10px}
 .seg button{height:32px;border-radius:7px}
@@ -288,11 +288,11 @@ textarea.field{display:block}
 .step-t .ib{align-self:flex-start;margin-top:0}
 .sels{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .sel{display:flex;align-items:center;gap:6px;background:var(--g1);border-radius:8px;padding:0 4px 0 10px;height:38px}
-.sel .an{font-size:14px;flex:none}
-.sel .si{width:54px;height:28px;border:1px solid var(--g3);border-radius:6px;background:var(--washi);text-align:right;padding:0 6px;font-size:15px;font-variant-numeric:tabular-nums;outline:none;min-width:0}
+.sel .an{font-size:15.5px;flex:none}
+.sel .si{width:54px;height:28px;border:1px solid var(--g3);border-radius:6px;background:var(--washi);text-align:right;padding:0 6px;font-size:16.5px;font-variant-numeric:tabular-nums;outline:none;min-width:0}
 .sel .si.w{width:72px}
 .sel .si:focus{border-color:var(--ink)}
-.sel .un{font-size:13px;color:var(--muted)}
+.sel .un{font-size:14.5px;color:var(--muted)}
 .sel .sx{width:28px;height:28px;border:none;background:transparent;display:flex;align-items:center;justify-content:center;color:var(--muted);padding:0}
 /* 第六輪：圓形選取與小跳動 */
 @keyframes hop{0%{transform:scale(.55)}55%{transform:scale(1.22)}100%{transform:scale(1)}}
@@ -316,35 +316,53 @@ textarea.field{display:block}
 @keyframes jig{0%{transform:rotate(-1.7deg)}100%{transform:rotate(1.7deg)}}
 .sq.w.jig{animation:jig .13s ease-in-out infinite alternate;cursor:default}
 .det.na,.det.na .sq.w:not(.jig){animation:none}
-.sqx{position:absolute;top:-6px;right:-6px;width:16px;height:16px;border-radius:50%;border:none;padding:0;background:var(--ink);color:var(--washi);font-size:12px;line-height:1;display:flex;align-items:center;justify-content:center;z-index:2}
+.sqx{position:absolute;top:-6px;right:-6px;width:16px;height:16px;border-radius:50%;border:none;padding:0;background:var(--ink);color:var(--washi);font-size:14px;line-height:1;display:flex;align-items:center;justify-content:center;z-index:2}
 .sqx::before{content:'';position:absolute;inset:-6px}
 .swrap{position:relative;overflow:hidden;border-top:1px solid var(--g2)}
 .swrap .dline{border-top:0}
 .swrow{position:relative;z-index:1;background:var(--washi);touch-action:pan-y;-webkit-user-select:none;user-select:none;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
 .swrap.open .swrow{transform:translateX(-88px)}
 .swrap .swrow{padding-right:16px}
-.swdel{position:absolute;right:0;top:0;bottom:0;width:88px;border:none;background:var(--red);color:#fff;font-size:15px;font-weight:500;display:flex;align-items:center;justify-content:center}
+.swdel{position:absolute;right:0;top:0;bottom:0;width:88px;border:none;background:var(--red);color:#fff;font-size:16.5px;font-weight:500;display:flex;align-items:center;justify-content:center}
 .pl.wd:disabled{opacity:.28;cursor:default}
 .pe{width:100%;border:0;border-top:1px solid var(--g2);background:transparent;text-align:left;padding:12px 0;display:flex;align-items:center;gap:12px}
 .pe:last-of-type{border-bottom:1px solid var(--g2)}
-.pe .amt{font-size:15px}
+.pe .amt{font-size:16.5px}
 .pe.out .amt{text-decoration:line-through;color:var(--muted)}
 .pe.out .pd{color:var(--muted)}
 .wrow{display:flex;align-items:center;gap:8px;margin-top:10px}
-.wrow>.muted{width:18px;font-size:13px;flex-shrink:0}
+.wrow>.muted{width:18px;font-size:14.5px;flex-shrink:0}
 .wrow .wd5{display:flex;gap:5px;flex:1;justify-content:space-between}
-.pvw{background:var(--g1);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:13px;color:var(--sub)}
-.pvw b{display:block;color:var(--ink);font-size:15px;font-weight:500;margin:2px 0 8px}
+.pvw{background:var(--g1);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:14.5px;color:var(--sub)}
+.pvw b{display:block;color:var(--ink);font-size:16.5px;font-weight:500;margin:2px 0 8px}
 .pvw b:last-child{margin-bottom:0}
 /* 第八輪 */
 .chk{border:1px solid var(--g3);border-radius:50%;background:var(--washi)}
 .chk.done{border-color:var(--ink)}
 .wk{border-top:1px solid var(--g2);border-bottom:1px solid var(--g2);padding:6px 0}
 .dlgopt{width:100%;height:48px;margin-top:8px;text-align:center}
-.dlgopt small{display:block;font-size:12px;opacity:.75;margin-top:-2px}
+.dlgopt small{display:block;font-size:14px;opacity:.75;margin-top:-2px}
 .ib{width:16px;height:16px;margin:3px 0 0 0;font:700 10px/1 'Inter',sans-serif}
-html.big .app,html.big nav.tabs .t,html.big .toast{zoom:1.14}
-html.big .sheet{zoom:1.1}
+/* r14：大字體（App 內「字體放大」或手機系統字體放大）時，版面可換行、不擠在一起 */
+.toprow{flex-wrap:wrap;gap:8px}
+.addbtn{white-space:nowrap}
+.pills .pl{max-width:100%}
+.seg button{height:auto;min-height:38px;line-height:1.2;padding:4px 6px}
+.seg.sm{width:auto;min-width:150px}
+.seg.sm button{height:auto;min-height:32px;padding:3px 6px}
+.det>.between{flex-wrap:wrap;gap:0 8px}
+.det>.between .row>span,.det>.between .row>button{white-space:nowrap}
+.it{padding:8px 0}
+.it .f{min-width:0}
+.it>.muted{text-align:right}
+.dlgopt{height:auto;min-height:48px;padding:6px 10px}
+.hrr{grid-template-columns:auto minmax(0,1fr) 104px}
+.hrr .hl{white-space:nowrap}
+.mbox .money{padding-right:1.9em}
+.mbox.u2 .money{padding-right:3.2em}
+html.fz-big .app,html.fz-big nav.tabs .t,html.fz-big .toast{zoom:1.15}
+html.fz-big .sheet{zoom:1.12;max-height:calc(94dvh / 1.12);max-width:calc(480px / 1.12)}
+html.fz-big .scrim.center .sheet{max-width:calc(360px / 1.12)}
 :root{color-scheme:light dark}
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]){--lt:none;--dk:block;--hl:block;--hd:none;--washi:#1A1917;--ink:#EFEBE3;--red:#F0C75E;--g1:#25231F;--g2:#33302A;--g3:#47433B;--muted:#A19C91;--sub:#D0CBC0}
@@ -374,25 +392,25 @@ html.big .sheet{zoom:1.1}
 .gd-dots i{width:7px;height:7px;border-radius:50%;background:var(--g3);transition:background .3s,width .3s}
 .gd-dots i.on{background:var(--ink);width:18px;border-radius:4px}
 .gd-h{font-family:'Noto Serif TC',serif;font-weight:400;font-size:28px;line-height:1.35;margin:6px 0 4px}
-.gd-p{color:var(--sub);font-size:16.5px;line-height:1.65;margin:6px 0}
+.gd-p{color:var(--sub);font-size:17.5px;line-height:1.65;margin:6px 0}
 .gd-ol{list-style:none;margin:12px 0 0;padding:0;counter-reset:g}
-.gd-ol li{counter-increment:g;display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--g2);font-size:18px;line-height:1.6}
+.gd-ol li{counter-increment:g;display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--g2);font-size:19px;line-height:1.6}
 .gd-ol li:first-child{border-top:none}
-.gd-ol li::before{content:counter(g);flex:0 0 38px;height:38px;border-radius:50%;background:var(--ink);color:var(--washi);font-size:20px;font-weight:500;display:flex;align-items:center;justify-content:center}
+.gd-ol li::before{content:counter(g);flex:0 0 38px;height:38px;border-radius:50%;background:var(--ink);color:var(--washi);font-size:21px;font-weight:500;display:flex;align-items:center;justify-content:center}
 .gd-ol li>span{padding-top:4px}
 .gd-ol li b{font-weight:500}
 .gd-ic{display:inline-flex;vertical-align:-5px;margin:0 2px;color:var(--ink)}
-.gd-warn{background:var(--g1);border-radius:12px;padding:12px 14px;font-size:16px;line-height:1.6;margin-top:12px;border-left:3px solid var(--red)}
-.gd-ok{background:var(--g1);border-radius:12px;padding:12px 14px;font-size:16px;line-height:1.6;margin-top:12px}
+.gd-warn{background:var(--g1);border-radius:12px;padding:12px 14px;font-size:17px;line-height:1.6;margin-top:12px;border-left:3px solid var(--red)}
+.gd-ok{background:var(--g1);border-radius:12px;padding:12px 14px;font-size:17px;line-height:1.6;margin-top:12px}
 .gd-links{display:flex;flex-direction:column;gap:8px;margin-top:16px}
 .gd-links a.go{text-decoration:none}
 .gd-nav{display:flex;gap:8px}
-.gd-nav .go{height:54px;font-size:17px}
-.gd-skip{border:none;background:transparent;color:var(--muted);font-size:16px;min-height:44px;padding:0 6px}
+.gd-nav .go{height:54px;font-size:18px}
+.gd-skip{border:none;background:transparent;color:var(--muted);font-size:17px;min-height:44px;padding:0 6px}
 .gd-hero{display:flex;justify-content:center;margin:6px 0 2px}
-.ct-area{width:100%;min-height:150px;border:1px solid var(--g3);background:var(--washi);border-radius:12px;padding:12px;outline:none;resize:vertical;line-height:1.6;font-size:15px}
+.ct-area{width:100%;min-height:150px;border:1px solid var(--g3);background:var(--washi);border-radius:12px;padding:12px;outline:none;resize:vertical;line-height:1.6;font-size:16.5px}
 .ct-area:focus{border-color:var(--ink)}
-.ct-chk{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--sub);line-height:1.6;margin-top:12px;min-height:44px}
+.ct-chk{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--sub);line-height:1.6;margin-top:12px;min-height:44px}
 .ct-chk input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ink);flex-shrink:0}
 .ct-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .ct-done{text-align:center;padding:28px 0 8px}
@@ -793,8 +811,8 @@ function renderDlg() {
   const o = ui.dlg, el = $('#dlg');
   if (!o) { el.innerHTML = ''; return; }
   el.innerHTML = '<div class="scrim center" data-a="dlgno"><div class="sheet" role="dialog" aria-modal="true" data-a="noop">' +
-    '<div class="serif" style="font-size:20px;padding-top:18px">' + esc(o.title) + '</div>' +
-    (o.text ? '<div class="muted" style="margin-top:8px;font-size:13px">' + esc(o.text) + '</div>' : '') + (o.html || '') +
+    '<div class="serif" style="font-size:21px;padding-top:18px">' + esc(o.title) + '</div>' +
+    (o.text ? '<div class="muted" style="margin-top:8px;font-size:14.5px">' + esc(o.text) + '</div>' : '') + (o.html || '') +
     (o.opts ? '<div style="margin-top:12px">' + o.opts.map((x, i) => '<button class="go dlgopt' + (x.line ? ' line' : '') + '" data-a="dlgopt" data-i="' + i + '" style="height:auto;min-height:52px;padding:8px 12px;flex-direction:column">' + esc(x.label) + (x.sub ? '<small>' + esc(x.sub) + '</small>' : '') + '</button>').join('') + '<button class="go line dlgopt" data-a="dlgno">' + esc(o.cancel || '取消，先不儲存') + '</button></div>' : '') +
     (o.opts || o.custom ? '' : '<div style="display:flex;gap:8px;margin-top:20px"><button class="go line" data-a="dlgno" style="height:48px">取消</button><button class="go' + (o.danger ? ' danger' : '') + '" data-a="dlgok" style="height:48px">' + esc(o.ok) + '</button></div>') + '</div></div>';
 }
@@ -802,7 +820,7 @@ function renderDlg() {
 /* ---------- main render ---------- */
 function render() {
   const app = $('#app');
-  document.documentElement.classList.toggle('big', !!(db && db.settings && db.settings.big));
+  document.documentElement.classList.toggle('fz-big', !!(db && db.settings && db.settings.big));
   document.documentElement.setAttribute('data-theme', (db && db.settings && db.settings.theme) || 'auto');
   app.innerHTML = ui.tab === 'cases' ? viewCases() : ui.tab === 'more' ? viewMore() : viewHome();
   $('#nav').innerHTML = '<nav class="tabs"><div class="t">' +
@@ -840,16 +858,16 @@ function monthPickHtml(py) {
     '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px">';
   for (let i = 0; i < 12; i++) {
     const on = py === cur.getFullYear() && i === cur.getMonth(), now = py === nowY && i === nowM;
-    h += '<button class="pl' + (on ? ' on' : '') + '" data-a="mpmon" data-y="' + py + '" data-m="' + i + '" style="height:56px;flex-direction:column;justify-content:center;gap:0;padding:0;line-height:1.25;' + (now && !on ? 'border-color:var(--ink);' : '') + '" aria-label="' + py + ' 年 ' + (i + 1) + ' 月' + (has[i + 1] ? '，有排班' : '') + '"><span style="font-size:17px;font-weight:' + (has[i + 1] ? 600 : 400) + '">' + (i + 1) + ' 月</span><span style="font-size:11px;opacity:.65">' + EN[i] + (has[i + 1] ? ' ·' : '') + '</span></button>';
+    h += '<button class="pl' + (on ? ' on' : '') + '" data-a="mpmon" data-y="' + py + '" data-m="' + i + '" style="height:56px;flex-direction:column;justify-content:center;gap:0;padding:0;line-height:1.25;' + (now && !on ? 'border-color:var(--ink);' : '') + '" aria-label="' + py + ' 年 ' + (i + 1) + ' 月' + (has[i + 1] ? '，有排班' : '') + '"><span style="font-size:18px;font-weight:' + (has[i + 1] ? 600 : 400) + '">' + (i + 1) + ' 月</span><span style="font-size:13px;opacity:.65">' + EN[i] + (has[i + 1] ? ' ·' : '') + '</span></button>';
   }
   return h + '</div><button class="go line dlgopt" data-a="mtoday" style="margin-top:14px">回到本月（' + nowY + ' 年 ' + (nowM + 1) + ' 月）</button>';
 }
-function openMonthPick(py) { ui.mpy = py; confirmBox({ title: '選擇年月', custom: true, html: monthPickHtml(py) + '<div class="muted" style="font-size:11px;margin-top:8px">粗體的月份有排班；點空白處關閉</div>' }); const el = document.querySelector('#mpys .pl.on'); if (el && el.scrollIntoView) el.scrollIntoView({ inline: 'center', block: 'nearest' }); }
+function openMonthPick(py) { ui.mpy = py; confirmBox({ title: '選擇年月', custom: true, html: monthPickHtml(py) + '<div class="muted" style="font-size:13px;margin-top:8px">粗體的月份有排班；點空白處關閉</div>' }); const el = document.querySelector('#mpys .pl.on'); if (el && el.scrollIntoView) el.scrollIntoView({ inline: 'center', block: 'nearest' }); }
 function monthRow() {
   const m = ui.month;
   return '<div class="between" style="margin:0 -12px">' +
     '<button class="iconbtn" data-a="mprev" aria-label="上個月">' + I.l + '</button>' +
-    '<button data-a="mpick" style="border:none;background:transparent;min-height:44px;font-size:20px" class="serif" aria-label="選擇年份與月份">' + m.getFullYear() + ' 年 ' + (m.getMonth() + 1) + ' 月<span class="muted" style="font-size:12px;margin-left:4px">▾</span></button>' +
+    '<button data-a="mpick" style="border:none;background:transparent;min-height:44px;font-size:21px" class="serif" aria-label="選擇年份與月份">' + m.getFullYear() + ' 年 ' + (m.getMonth() + 1) + ' 月<span class="muted" style="font-size:14px;margin-left:4px">▾</span></button>' +
     '<button class="iconbtn" data-a="mnext" aria-label="下個月">' + I.r + '</button></div>';
 }
 
@@ -884,10 +902,10 @@ function homeNotes() {
   if (db.shifts.length >= 3) {
     const days = s.lastBackup ? Math.round((todayD() - pd(s.lastBackup)) / 864e5) : null;
     if ((days == null || days > 30) && !(s.bkSnooze && s.bkSnooze > ts))
-      h += '<div class="box" style="margin-top:16px"><div style="font-weight:500">記得備份</div><div class="muted" style="font-size:13px;margin-top:2px">資料只存在這支手機，' + (days == null ? '還沒備份過' : '已經 ' + days + ' 天沒備份') + '。換手機或清除瀏覽器會不見。</div><div class="row" style="gap:8px;margin-top:10px"><button class="pl on" data-a="backup">去備份</button><button class="pl" data-a="bkskip">7 天後再提醒</button></div></div>';
+      h += '<div class="box" style="margin-top:16px"><div style="font-weight:500">記得備份</div><div class="muted" style="font-size:14.5px;margin-top:2px">資料只存在這支手機，' + (days == null ? '還沒備份過' : '已經 ' + days + ' 天沒備份') + '。換手機或清除瀏覽器會不見。</div><div class="row" style="gap:8px;margin-top:10px"><button class="pl on" data-a="backup">去備份</button><button class="pl" data-a="bkskip">7 天後再提醒</button></div></div>';
   }
   if (db.shifts.length && !s.tip1)
-    h += '<div class="box" style="margin-top:12px"><div style="font-weight:500">小提醒</div><div class="muted" style="font-size:13px;margin-top:2px;line-height:1.7">點日期看當天的班，向左滑可以刪除。<br>案件頁長按有班的日期，可以一次刪除多餘的班。<br>長按下面「即將入帳」的案件，可以調整入帳日期和規則。</div><button class="pl on" data-a="tipok" style="margin-top:10px">知道了</button></div>';
+    h += '<div class="box" style="margin-top:12px"><div style="font-weight:500">小提醒</div><div class="muted" style="font-size:14.5px;margin-top:2px;line-height:1.7">點日期看當天的班，向左滑可以刪除。<br>案件頁長按有班的日期，可以一次刪除多餘的班。<br>長按下面「即將入帳」的案件，可以調整入帳日期和規則。</div><button class="pl on" data-a="tipok" style="margin-top:10px">知道了</button></div>';
   return h;
 }
 
@@ -903,26 +921,26 @@ function viewHome() {
   const legend = db.cases.filter(c => inMonth[c.id]).map(c => '<span>' + kamon(c.mark, 11, 2) + esc(c.name) + '</span>').join('');
   const up = upcoming().slice(0, 8);
   let h = '<header class="top">' + monthRow() +
-    '<div class="mini"><div><div class="in"><div class="between" style="align-items:baseline"><span style="font-size:12px" class="muted">' + (mo + 1) + ' 月應收 <b class="serif num" style="font-size:22px;color:var(--ink);font-weight:300" data-count="' + st.due + '">' + money(st.due) + '</b></span>' +
-    '<span class="muted num" style="font-size:12px">已入帳 <b class="num" style="color:var(--ink);font-weight:500" data-got>' + money(st.got) + '</b> · <span data-pct>' + st.pct + '%</span></span></div>' +
+    '<div class="mini"><div><div class="in"><div class="between" style="align-items:baseline"><span style="font-size:14px" class="muted">' + (mo + 1) + ' 月應收 <b class="serif num" style="font-size:22px;color:var(--ink);font-weight:300" data-count="' + st.due + '">' + money(st.due) + '</b></span>' +
+    '<span class="muted num" style="font-size:14px">已入帳 <b class="num" style="color:var(--ink);font-weight:500" data-got>' + money(st.got) + '</b> · <span data-pct>' + st.pct + '%</span></span></div>' +
     '<div class="bar" style="margin-top:8px"><i data-bar style="width:' + st.pct + '%"></i></div><span data-float="mini"></span></div></div></div></header>' +
-    '<div id="bignum" style="position:relative;margin-top:6px"><div class="muted" style="font-size:13px">本月應收</div>' +
-    '<div class="row" style="align-items:baseline;gap:6px;margin-top:2px"><span style="font-size:14px;font-weight:500">NT$</span><span class="serif big num" data-count="' + st.due + '">' + money(st.due) + '</span></div>' +
+    '<div id="bignum" style="position:relative;margin-top:6px"><div class="muted" style="font-size:14.5px">本月應收</div>' +
+    '<div class="row" style="align-items:baseline;gap:6px;margin-top:2px"><span style="font-size:15.5px;font-weight:500">NT$</span><span class="serif big num" data-count="' + st.due + '">' + money(st.due) + '</span></div>' +
     '<div class="bar"><i data-bar style="width:' + st.pct + '%"></i></div>' +
-    '<div class="between muted num" style="font-size:12px;margin-top:8px"><span>已入帳 <span data-got>' + money(st.got) + '</span></span><span data-pct>' + st.pct + '%</span></div><span data-float="big"></span></div>' +
-    (function () { const s = monthPlan(y, mo); return db.shifts.length ? '<div class="muted num" style="font-size:13px;margin-top:6px">' + (mo + 1) + ' 月預計上班 ' + s.work + ' 天 · 休 ' + s.rest + ' 天</div>' : ''; })() +
+    '<div class="between muted num" style="font-size:14px;margin-top:8px"><span>已入帳 <span data-got>' + money(st.got) + '</span></span><span data-pct>' + st.pct + '%</span></div><span data-float="big"></span></div>' +
+    (function () { const s = monthPlan(y, mo); return db.shifts.length ? '<div class="muted num" style="font-size:14.5px;margin-top:6px">' + (mo + 1) + ' 月預計上班 ' + s.work + ' 天 · 休 ' + s.rest + ' 天</div>' : ''; })() +
     '<div class="wk" style="margin-top:22px">' + WD.map(w => '<span>' + w + '</span>').join('') + '</div>' +
     '<div class="cal">' + calCells(y, mo, { act: 'day', pays: payDaysInMonth(y, mo) }) + '</div>' +
     '<div class="legend">' + legend + '<span><span aria-hidden="true" style="display:inline-flex;color:var(--red)">' + coin(12) + '</span>撥款日</span></div>' +
     homeNotes() +
-    '<div class="sec sec-h"><span class="cap">即將入帳</span><span class="muted" style="font-size:12px">點圓圈確認入帳 · 長按案件可編輯</span></div><div style="margin-top:8px" id="uplist">';
+    '<div class="sec sec-h"><span class="cap">即將入帳</span><span class="muted" style="font-size:14px">點圓圈確認入帳 · 長按案件可編輯</span></div><div style="margin-top:8px" id="uplist">';
   if (!up.length) h += blank('近期沒有待入帳款項', '排班後會自動算出撥款日', '', true);
   for (const u of up) {
     const d = pd(u.date);
-    h += '<div class="pr' + (u.overdue ? ' over' : '') + '"><div class="lpz" data-lp="up" data-c="' + u.c.id + '" data-d="' + u.date + '" style="flex:1;min-width:0;display:flex;align-items:center;gap:14px"><div class="dd"><b class="serif num" style="font-size:22px;font-weight:300;line-height:1;display:block">' + d.getDate() + '</b><span style="font-size:10px;letter-spacing:.18em" class="muted">' + MON[d.getMonth()].slice(0, 3) + '</span></div>' +
-      '<div style="flex:1;min-width:0"><div class="row" style="gap:6px;font-size:14px;font-weight:500">' + kamon(u.c.mark, 12, 2) + esc(u.c.name) + (u.overdue ? ' <span class="tag red">逾期 ' + u.days + ' 天</span>' : '') + '</div>' +
-      '<div class="muted" style="font-size:12px;margin-top:2px">' + esc(cycleText(u.c).split(' · ')[0]) + ' · ' + u.n + ' 班 · ' + md(u.start) + '–' + md(u.end) + '</div></div></div>' +
-      '<span class="num" style="font-size:15px">' + money(u.amount) + '</span>' +
+    h += '<div class="pr' + (u.overdue ? ' over' : '') + '"><div class="lpz" data-lp="up" data-c="' + u.c.id + '" data-d="' + u.date + '" style="flex:1;min-width:0;display:flex;align-items:center;gap:14px"><div class="dd"><b class="serif num" style="font-size:22px;font-weight:300;line-height:1;display:block">' + d.getDate() + '</b><span style="font-size:13px;letter-spacing:.18em" class="muted">' + MON[d.getMonth()].slice(0, 3) + '</span></div>' +
+      '<div style="flex:1;min-width:0"><div class="row" style="gap:6px;font-size:15.5px;font-weight:500">' + kamon(u.c.mark, 12, 2) + esc(u.c.name) + (u.overdue ? ' <span class="tag red">逾期 ' + u.days + ' 天</span>' : '') + '</div>' +
+      '<div class="muted" style="font-size:14px;margin-top:2px">' + esc(cycleText(u.c).split(' · ')[0]) + ' · ' + u.n + ' 班 · ' + md(u.start) + '–' + md(u.end) + '</div></div></div>' +
+      '<span class="num" style="font-size:16.5px">' + money(u.amount) + '</span>' +
       '<button class="chk" data-a="pay" data-c="' + u.c.id + '" data-d="' + u.date + '" aria-label="確認 ' + esc(u.c.name) + ' ' + md(u.date) + ' 已入帳"></button></div>';
   }
   return h + '</div>';
@@ -961,7 +979,7 @@ function caseJump(c, m) {
     const has = ys[y] && ys[y][i], on = i === m.getMonth() + 1;
     h += '<button class="pl' + (on ? ' on' : '') + '" data-a="cmon" data-c="' + c.id + '" data-y="' + y + '" data-m="' + (i - 1) + '" style="padding:0;justify-content:center;font-weight:' + (has ? 600 : 400) + (has || on ? '' : ';opacity:.5') + '" aria-label="' + y + ' 年 ' + i + ' 月' + (has ? '，有出勤' : '') + '">' + i + '月</button>';
   }
-  return h + '</div><div class="muted" style="font-size:11px;margin-top:8px">粗體的月份有出勤</div></div>';
+  return h + '</div><div class="muted" style="font-size:13px;margin-top:8px">粗體的月份有出勤</div></div>';
 }
 function caseTotals(c, mon) {
   const k = mkey(mon || ui.month);
@@ -987,8 +1005,8 @@ function viewCases() {
   for (const c of list) {
     const m = caseMonth(c), y = m.getFullYear(), mo = m.getMonth(), t = caseTotals(c, m), open = ui.open === c.id, cd = c.active ? '' : ' data-c="' + c.id + '"';
     h += '<div class="case' + (open ? ' open' : '') + '"><button data-a="copen" data-id="' + c.id + '" aria-expanded="' + open + '">' + kamon(c.mark, 22, 1.6) +
-      '<span style="flex:1;min-width:0"><span style="display:block;font-size:17px;font-weight:500">' + esc(c.name) + '</span><span class="muted" style="display:block;font-size:12px;margin-top:3px">' + esc(sourceName(c.sourceId)) + ' · ' + payText(c) + '</span></span>' +
-      '<span style="text-align:right"><span class="num" style="display:block;font-size:16px">' + money(c.active ? t.mamt : t.amt) + '</span><span class="muted" style="display:block;font-size:12px;margin-top:3px">' + (c.active ? (mo + 1) + ' 月 ' + t.mn + ' 天' : '共 ' + t.days + ' 天') + '</span></span>' + I.chev + '</button>';
+      '<span style="flex:1;min-width:0"><span style="display:block;font-size:18px;font-weight:500">' + esc(c.name) + '</span><span class="muted" style="display:block;font-size:14px;margin-top:3px">' + esc(sourceName(c.sourceId)) + ' · ' + payText(c) + '</span></span>' +
+      '<span style="text-align:right"><span class="num" style="display:block;font-size:17px">' + money(c.active ? t.mamt : t.amt) + '</span><span class="muted" style="display:block;font-size:14px;margin-top:3px">' + (c.active ? (mo + 1) + ' 月 ' + t.mn + ' 天' : '共 ' + t.days + ' 天') + '</span></span>' + I.chev + '</button>';
     if (open) {
       let g = '';
       for (let i = 0; i < wd0(new Date(y, mo, 1)); i++) g += '<span class="sq e"></span>';
@@ -999,12 +1017,12 @@ function viewCases() {
           : '<button class="sq w' + (ds === ts ? ' t' : '') + '" data-a="day" data-lp="sq" data-c="' + c.id + '" data-d="' + ds + '" style="animation-delay:' + d * 18 + 'ms" aria-label="' + (mo + 1) + '月' + d + '日 有上班，點一下查看或修改，長按進入刪除">' + d + '</button>')
           : '<span class="sq' + (ds === ts ? ' t' : '') + '">' + d + '</span>';
       }
-      h += '<div class="det' + (ui.na ? ' na' : '') + '"><div class="grid2" style="margin-top:0"><div class="stat"><div class="muted" style="font-size:12px">累計天數</div><div class="serif num" style="font-size:24px;margin-top:4px">' + t.days + ' 天</div></div><div class="stat"><div class="muted" style="font-size:12px">累計收入</div><div class="serif num" style="font-size:24px;margin-top:4px">' + money(t.amt) + '</div></div></div>' +
-        '<div class="between" style="margin-top:14px"><div class="row" style="margin-left:-12px"><button class="iconbtn" data-a="mprev"' + cd + ' aria-label="上個月">' + I.l + '</button>' + (c.active ? '<span class="muted" style="font-size:12px">' + y + ' 年 ' + (mo + 1) + ' 月出勤</span>' : '<button data-a="cjump" data-c="' + c.id + '" class="muted" style="font-size:12px;border:none;background:transparent;padding:8px 4px;text-decoration:underline" aria-expanded="' + (ui.cjump === c.id) + '">' + y + ' 年 ' + (mo + 1) + ' 月出勤 ▾</button>') + '<button class="iconbtn" data-a="mnext"' + cd + ' aria-label="下個月">' + I.r + '</button></div><span class="muted" style="font-size:12px">' + esc(cycleText(c)) + '</span></div>' +
+      h += '<div class="det' + (ui.na ? ' na' : '') + '"><div class="grid2" style="margin-top:0"><div class="stat"><div class="muted" style="font-size:14px">累計天數</div><div class="serif num" style="font-size:24px;margin-top:4px">' + t.days + ' 天</div></div><div class="stat"><div class="muted" style="font-size:14px">累計收入</div><div class="serif num" style="font-size:24px;margin-top:4px">' + money(t.amt) + '</div></div></div>' +
+        '<div class="between" style="margin-top:14px"><div class="row" style="margin-left:-12px"><button class="iconbtn" data-a="mprev"' + cd + ' aria-label="上個月">' + I.l + '</button>' + (c.active ? '<span class="muted" style="font-size:14px">' + y + ' 年 ' + (mo + 1) + ' 月出勤</span>' : '<button data-a="cjump" data-c="' + c.id + '" class="muted" style="font-size:14px;border:none;background:transparent;padding:8px 4px;text-decoration:underline" aria-expanded="' + (ui.cjump === c.id) + '">' + y + ' 年 ' + (mo + 1) + ' 月出勤 ▾</button>') + '<button class="iconbtn" data-a="mnext"' + cd + ' aria-label="下個月">' + I.r + '</button></div><span class="muted" style="font-size:14px">' + esc(cycleText(c)) + '</span></div>' +
         (!c.active && ui.cjump === c.id ? caseJump(c, m) : '') +
-        '<div class="wk" style="font-size:10px">' + WD.map(w => '<span>' + w + '</span>').join('') + '</div><div class="sqs">' + g + '</div>' +
-        '<div class="muted" style="font-size:12px;margin-top:6px">' + (ui.jig === c.id ? '點日期右上角的 × 刪除那天的班，點空白處完成' : '點有顏色的日期可以修改那天的時間；長按日期可刪除班') + '</div>' +
-        (c.note ? '<div class="box" style="font-size:13px;white-space:pre-wrap">' + esc(c.note) + '</div>' : '') +
+        '<div class="wk" style="font-size:13px">' + WD.map(w => '<span>' + w + '</span>').join('') + '</div><div class="sqs">' + g + '</div>' +
+        '<div class="muted" style="font-size:14px;margin-top:6px">' + (ui.jig === c.id ? '點日期右上角的 × 刪除那天的班，點空白處完成' : '點有顏色的日期可以修改那天的時間；長按日期可刪除班') + '</div>' +
+        (c.note ? '<div class="box" style="font-size:14.5px;white-space:pre-wrap">' + esc(c.note) + '</div>' : '') +
         '<div class="pills" style="margin-top:16px"><button class="pl" data-a="editcase" data-id="' + c.id + '">' + I.edit + '編輯</button><button class="pl" data-a="endcase" data-id="' + c.id + '">' + (c.active ? '結案' : '恢復進行中') + '</button><button class="pl" data-a="delcase" data-id="' + c.id + '" style="color:var(--red)">刪除</button></div></div>';
     }
     h += '</div>';
@@ -1030,11 +1048,11 @@ function viewMore() {
     h += blank('這一年還沒開始', '往右滑回到今年');
   } else {
     const sel = ui.yearSel;
-    h += '<div class="between" style="margin-top:6px"><span class="muted" style="font-size:13px">' + (ui.yearMode ? '實收' : '應收') + (n === 12 ? '（全年）' : '（1–' + n + ' 月）') + '</span>' +
+    h += '<div class="between" style="margin-top:6px"><span class="muted" style="font-size:14.5px">' + (ui.yearMode ? '實收' : '應收') + (n === 12 ? '（全年）' : '（1–' + n + ' 月）') + '</span>' +
       '<div class="seg sm"><button class="' + (ui.yearMode ? '' : 'on') + '" data-a="ymode" data-v="0">應收</button><button class="' + (ui.yearMode ? 'on' : '') + '" data-a="ymode" data-v="1">實收</button></div></div>' +
-      '<div class="row" style="align-items:baseline;gap:6px;margin-top:4px"><span style="font-size:14px;font-weight:500">NT$</span><span class="serif num" style="font-size:46px;letter-spacing:-.04em">' + money(total) + '</span></div>' +
-      '<div class="num" style="font-size:13px;color:var(--sub)">月平均 ' + money(avg) + '</div>' +
-      '<div class="between num" style="margin-top:22px;font-size:13px;height:22px"><span class="muted">' + (sel + 1) + ' 月' + (sel >= n ? '（預排）' : '') + '</span><span style="font-weight:500">NT$ ' + money(v[sel]) + '</span></div>' +
+      '<div class="row" style="align-items:baseline;gap:6px;margin-top:4px"><span style="font-size:15.5px;font-weight:500">NT$</span><span class="serif num" style="font-size:46px;letter-spacing:-.04em">' + money(total) + '</span></div>' +
+      '<div class="num" style="font-size:14.5px;color:var(--sub)">月平均 ' + money(avg) + '</div>' +
+      '<div class="between num" style="margin-top:22px;font-size:14.5px;height:22px"><span class="muted">' + (sel + 1) + ' 月' + (sel >= n ? '（預排）' : '') + '</span><span style="font-weight:500">NT$ ' + money(v[sel]) + '</span></div>' +
       '<div class="chart">' + v.map((x, i) => {
         const fut = i >= n;
         return '<button class="bc' + (y === cur && i === T0.getMonth() ? ' cur' : '') + (i === sel ? ' sel' : '') + (fut ? ' fut' : '') + '" data-a="ybar" data-v="' + i + '" aria-label="' + (i + 1) + '月 ' + money(x) + '"><i style="height:' + (fut ? (x > 0 ? Math.max(20, sc(x)) : 0) : Math.max(3, sc(x))) + 'px' + (fut && !(x > 0) ? ';border:none' : '') + '"></i></button>';
@@ -1042,19 +1060,19 @@ function viewMore() {
       (avg ? '<div class="avg" style="bottom:' + sc(avg) + 'px" aria-hidden="true"><span>平均 ' + money(avg) + '</span></div>' : '') + '</div>' +
       '<div class="ml">' + v.map((x, i) => '<span>' + (i + 1) + '</span>').join('') + '</div>';
   }
-  h += '</div><div class="muted" style="text-align:center;font-size:11px;margin-top:10px">左右滑動切換年度</div></div>' +
+  h += '</div><div class="muted" style="text-align:center;font-size:13px;margin-top:10px">左右滑動切換年度</div></div>' +
     restCard(y, ui.yearSel) +
     '<div style="margin-top:28px">' +
-    '<button class="it" data-a="sources"><span class="f">派案來源</span><span class="muted" style="font-size:13px">' + db.sources.length + ' 個</span>' + I.r + '</button>' +
-    '<button class="it" data-a="rates"><span class="f">特殊加成設定</span><span class="muted" style="font-size:13px">' + db.settings.rates.length + ' 種</span>' + I.r + '</button>' +
-    '<button class="it" data-a="payments"><span class="f">收款紀錄</span><span class="muted" style="font-size:13px">' + db.payments.length + ' 筆</span>' + I.r + '</button>' +
-    '<div class="it" style="padding:10px 0"><span class="f">外觀</span><div class="seg sm" style="width:220px"><button class="' + ((db.settings.theme || 'auto') === 'auto' ? 'on' : '') + '" data-a="settheme" data-v="auto">跟隨系統</button><button class="' + (db.settings.theme === 'light' ? 'on' : '') + '" data-a="settheme" data-v="light">淺色</button><button class="' + (db.settings.theme === 'dark' ? 'on' : '') + '" data-a="settheme" data-v="dark">深色</button></div></div>' +
-    '<button class="it" data-a="bigtoggle"><span class="f">字體放大</span><span class="muted" style="font-size:13px">' + (db.settings.big ? '已開' : '關') + '</span></button>' +
-    '<button class="it" data-a="backup"><span class="f">備份與匯入</span><span class="muted" style="font-size:13px">匯出、匯入、範例</span>' + I.r + '</button>' +
-    '<button class="it" data-a="privacy"><span class="f">隱私說明</span><span class="muted" style="font-size:13px">資料存在哪裡</span>' + I.r + '</button>' +
-    '<button class="it" data-a="guide"><span class="f">使用教學</span><span class="muted" style="font-size:13px">加到主畫面、基本操作</span>' + I.r + '</button>' +
-    '<button class="it" data-a="contact"><span class="f">與開發者聯繫</span><span class="muted" style="font-size:13px">意見、問題、建議</span>' + I.r + '</button></div>' +
-    '<p class="muted" style="font-size:12px;margin-top:20px">資料只存在這台裝置的瀏覽器裡，不會上傳。換手機或清除瀏覽器前，請先匯出備份。</p>';
+    '<button class="it" data-a="sources"><span class="f">派案來源</span><span class="muted" style="font-size:14.5px">' + db.sources.length + ' 個</span>' + I.r + '</button>' +
+    '<button class="it" data-a="rates"><span class="f">特殊加成設定</span><span class="muted" style="font-size:14.5px">' + db.settings.rates.length + ' 種</span>' + I.r + '</button>' +
+    '<button class="it" data-a="payments"><span class="f">收款紀錄</span><span class="muted" style="font-size:14.5px">' + db.payments.length + ' 筆</span>' + I.r + '</button>' +
+    '<div class="it" style="padding:10px 0"><span class="f">外觀</span><div class="seg sm" style="flex:0 1 250px;min-width:0"><button class="' + ((db.settings.theme || 'auto') === 'auto' ? 'on' : '') + '" data-a="settheme" data-v="auto">跟隨系統</button><button class="' + (db.settings.theme === 'light' ? 'on' : '') + '" data-a="settheme" data-v="light">淺色</button><button class="' + (db.settings.theme === 'dark' ? 'on' : '') + '" data-a="settheme" data-v="dark">深色</button></div></div>' +
+    '<button class="it" data-a="bigtoggle"><span class="f">字體放大</span><span class="muted" style="font-size:14.5px">' + (db.settings.big ? '已開' : '關') + '</span></button>' +
+    '<button class="it" data-a="backup"><span class="f">備份與匯入</span><span class="muted" style="font-size:14.5px">匯出、匯入、範例</span>' + I.r + '</button>' +
+    '<button class="it" data-a="privacy"><span class="f">隱私說明</span><span class="muted" style="font-size:14.5px">資料存在哪裡</span>' + I.r + '</button>' +
+    '<button class="it" data-a="guide"><span class="f">使用教學</span><span class="muted" style="font-size:14.5px">加到主畫面、基本操作</span>' + I.r + '</button>' +
+    '<button class="it" data-a="contact"><span class="f">與開發者聯繫</span><span class="muted" style="font-size:14.5px">意見、問題、建議</span>' + I.r + '</button></div>' +
+    '<p class="muted" style="font-size:14px;margin-top:20px">資料只存在這台裝置的瀏覽器裡，不會上傳。換手機或清除瀏覽器前，請先匯出備份。</p>';
   return h;
 }
 
@@ -1091,25 +1109,26 @@ function restCard(y, mo) {
   if (!db.shifts.length) return '';
   const s = monthPlan(y, mo), yw = yearWork(y);
   const cur = y === T0.getFullYear() && mo === T0.getMonth();
-  return '<div class="sec"><div class="between"><span class="cap">出勤與休假</span><span class="muted" style="font-size:13px">休＝沒有班的日子</span></div>' +
-    '<div class="grid2"><div class="stat"><div class="muted" style="font-size:13px">' + (mo + 1) + ' 月預計休</div><div class="serif num" style="font-size:28px;margin-top:2px">' + s.rest + ' <span style="font-size:15px">天</span></div></div>' +
-    '<div class="stat"><div class="muted" style="font-size:13px">' + (mo + 1) + ' 月上班</div><div class="serif num" style="font-size:28px;margin-top:2px">' + s.work + ' <span style="font-size:15px">天</span></div></div></div>' +
-    '<div class="muted" style="font-size:13px;margin-top:6px">含已排好、還沒到的日子</div>' +
+  return '<div class="sec"><div class="between"><span class="cap">出勤與休假</span><span class="muted" style="font-size:14.5px">休＝沒有班的日子</span></div>' +
+    '<div class="grid2"><div class="stat"><div class="muted" style="font-size:14.5px">' + (mo + 1) + ' 月預計休</div><div class="serif num" style="font-size:28px;margin-top:2px">' + s.rest + ' <span style="font-size:16.5px">天</span></div></div>' +
+    '<div class="stat"><div class="muted" style="font-size:14.5px">' + (mo + 1) + ' 月上班</div><div class="serif num" style="font-size:28px;margin-top:2px">' + s.work + ' <span style="font-size:16.5px">天</span></div></div></div>' +
+    '<div class="muted" style="font-size:14.5px;margin-top:6px">含已排好、還沒到的日子</div>' +
     '<div style="margin-top:10px">' +
     '<div class="between" style="padding:10px 0;border-top:1px solid var(--g2)"><span>' + y + ' 年平均月休</span><b class="num" style="font-weight:500">' + (yw.cnt ? d1(yw.avgRest) + ' 天' : '資料還不夠') + '</b></div>' +
     '<div class="between" style="padding:10px 0;border-top:1px solid var(--g2)"><span>' + y + ' 年平均每月上班</span><b class="num" style="font-weight:500">' + (yw.cnt ? d1(yw.avgWork) + ' 天' : '資料還不夠') + '</b></div>' +
-    '<div class="between" style="padding:10px 0;border-top:1px solid var(--g2);border-bottom:1px solid var(--g2)"><span>最長連續放假</span><span class="num"><b style="font-weight:500">' + yw.best + ' 天</b>' + (yw.best ? ' <span class="muted" style="font-size:13px">' + md(yw.bs) + '–' + md(yw.be) + '</span>' : '') + '</span></div></div>' +
-    '<div class="muted" style="font-size:12px;margin-top:6px">平均只算到今天；本月過了 7 天才會納入，並換算成整月。點上面年度圖的月份可切換月份。</div></div>';
+    '<div class="between" style="padding:10px 0;border-top:1px solid var(--g2);border-bottom:1px solid var(--g2)"><span>最長連續放假</span><span class="num"><b style="font-weight:500">' + yw.best + ' 天</b>' + (yw.best ? ' <span class="muted" style="font-size:14.5px">' + md(yw.bs) + '–' + md(yw.be) + '</span>' : '') + '</span></div></div>' +
+    '<div class="muted" style="font-size:14px;margin-top:6px">平均只算到今天；本月過了 7 天才會納入，並換算成整月。點上面年度圖的月份可切換月份。</div></div>';
 }
 
 /* ---------- 使用教學（第一次開啟自動跳出） ---------- */
 const CFG = window.SHIFTBOOK_CONFIG || {};
-const APP_VER = 'r13';
+const APP_VER = 'r14';
 const GKEY = 'shiftbook-guide-seen';
 function guideSeen() { try { return localStorage.getItem(GKEY); } catch (e) { return null; } }
 function markGuideSeen() { try { localStorage.setItem(GKEY, '1'); } catch (e) {} }
 const UA = navigator.userAgent || '';
 const IS_IOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+if (IS_IOS) document.documentElement.classList.add('ios');
 const IS_ANDROID = /Android/i.test(UA);
 const IN_APP = /Line\/|FBAN|FBAV|Instagram|MicroMessenger|Messenger/i.test(UA);
 function isStandalone() { try { return !!(navigator.standalone || (window.matchMedia && matchMedia('(display-mode: standalone)').matches)); } catch (e) { return false; } }
@@ -1185,7 +1204,7 @@ const GSTEPS = [
       '<div class="gd-links"><button class="go" data-a="gcontact">與開發者聯繫</button>' +
       '<a class="go line" href="shiftbook-guide.pdf" target="_blank" rel="noopener" download="' + PDF_NAME + '">下載教學文件（PDF）</a>' +
       '<a class="go line" href="guide.html" target="_blank" rel="noopener">開啟網頁版教學</a></div>' +
-      '<p class="muted" style="font-size:12px;margin-top:14px;text-align:center">之後想重看：更多 → 使用教學</p>';
+      '<p class="muted" style="font-size:14px;margin-top:14px;text-align:center">之後想重看：更多 → 使用教學</p>';
   } }
 ];
 function openGuide(i) { gd.i = i || 0; openSheet('guide'); }
@@ -1198,7 +1217,7 @@ function sheetGuide() {
 }
 
 function sheetPrivacy() {
-  const row = function (ic, t, d) { return '<li><span><b>' + t + '</b><br><span style="color:var(--sub);font-size:16px;line-height:1.55">' + d + '</span></span></li>'; };
+  const row = function (ic, t, d) { return '<li><span><b>' + t + '</b><br><span style="color:var(--sub);font-size:17px;line-height:1.55">' + d + '</span></span></li>'; };
   const b = '<div class="gd-h">你的資料，只在你手上</div>' +
     '<p class="gd-p">你輸入的案件、班表、金額，<b style="font-weight:500">開發者看不到</b>，也不會傳到任何伺服器。</p>' +
     '<ol class="gd-ol">' +
@@ -1227,9 +1246,9 @@ function sheetContact() {
   const b = '<p class="gd-p" style="margin-top:4px">有想法、遇到問題或發現哪裡怪怪的，寫在這裡，開發者會收到。</p>' +
     '<div class="gd-ok" style="margin-top:8px">🔒 只會送出你在這裡寫的內容。你的案件、班表和金額<b style="font-weight:500">不會</b>跟著送出。</div>' +
     '<div class="seg" style="margin-top:12px">' + T.map(function (x) { return '<button class="' + (ct.type === x ? 'on' : '') + '" data-a="ctype" data-v="' + x + '">' + x + '</button>'; }).join('') + '</div>' +
-    '<div class="sec" style="margin-top:16px"><label class="hint" for="ct-msg" style="font-size:13px;color:var(--muted)">想說的話</label>' +
+    '<div class="sec" style="margin-top:16px"><label class="hint" for="ct-msg" style="font-size:14.5px;color:var(--muted)">想說的話</label>' +
     '<textarea id="ct-msg" class="ct-area" data-i="ct-msg" maxlength="2000" placeholder="' + (ct.type === '問題' ? '哪個畫面、做了什麼、看到什麼狀況？' : ct.type === '功能許願' ? '希望多一個什麼功能？' : '用起來的感覺、哪裡好用、哪裡不順都可以說') + '">' + esc(ct.msg) + '</textarea></div>' +
-    '<div class="sec" style="margin-top:14px"><label class="hint" for="ct-contact" style="font-size:13px;color:var(--muted)">聯絡方式（選填，想收到回覆才需要）</label>' +
+    '<div class="sec" style="margin-top:14px"><label class="hint" for="ct-contact" style="font-size:14.5px;color:var(--muted)">聯絡方式（選填，想收到回覆才需要）</label>' +
     '<input id="ct-contact" class="field" data-i="ct-contact" maxlength="120" placeholder="Email 或 LINE ID" value="' + esc(ct.contact) + '" autocomplete="off"></div>' +
     '<label class="ct-chk"><input type="checkbox" data-i="ct-dev"' + (ct.dev ? ' checked' : '') + '><span>一併附上手機型號與瀏覽器資訊，方便開發者找問題。<b style="font-weight:500">不會</b>包含你的案件、班表和金額。</span></label>' +
     '<input class="ct-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" data-i="ct-hp">' +
@@ -1353,36 +1372,36 @@ function timeline(s, e, h) {
   return '<div style="margin-top:12px;position:relative;height:26px;border-radius:8px;background:var(--g2);overflow:hidden" role="img" aria-label="工作 ' + hm(s) + ' 到 ' + hm(e) + '">' +
     day.map(g => '<div style="position:absolute;top:0;bottom:0;left:' + pct(g[0]) + ';width:' + pct(g[1] - g[0]) + ';background:var(--washi)"></div>').join('') +
     segs.filter(g => g[1] > g[0]).map(g => '<div style="position:absolute;top:6px;bottom:6px;left:' + pct(g[0]) + ';width:' + pct(g[1] - g[0]) + ';background:var(--red);border-radius:4px"></div>').join('') + '</div>' +
-    '<div class="between muted num" style="font-size:10px;margin-top:4px"><span>0 點</span><span>6</span><span>12</span><span>18</span><span>24 點</span></div>';
+    '<div class="between muted num" style="font-size:13px;margin-top:4px"><span>0 點</span><span>6</span><span>12</span><span>18</span><span>24 點</span></div>';
 }
 
 /* 一天：查看、修改時間、刪除 */
 function sheetDay() {
   const d = pd(dayDs), list = db.shifts.filter(s => s.date === dayDs);
-  const head = headRow('', (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日 <span class="muted" style="font-size:15px">週' + WD[wd0(d)] + '</span>');
+  const head = headRow('', (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日 <span class="muted" style="font-size:16.5px">週' + WD[wd0(d)] + '</span>');
   let b = '<div style="margin-top:8px">';
   if (!list.length) b += blank('這天沒有排班', '', '', true);
   let sum = 0;
   for (const s of list) {
     const c = caseById(s.caseId); sum += s.amount;
     const open = dayEdit && dayEdit.id === s.id;
-    b += '<div class="swrap' + (ui.swOpen === s.id ? ' open' : '') + '"><button class="swdel" data-a="delshift" data-id="' + s.id + '" aria-label="刪除這一班">刪除</button><div class="dline tap swrow" data-a="dedit" data-id="' + s.id + '" role="button" aria-expanded="' + open + '">' + (c ? kamon(c.mark, 20, 1.6) : '') + '<div style="flex:1"><div style="font-weight:500">' + esc(c ? c.name : '已刪除案件') + (s.manual ? ' <span class="tag">已改金額</span>' : '') + '</div><div class="muted num" style="font-size:12px">' + (s.start != null ? hm(s.start) + '–' + hm(s.end) + ' · ' + hrs(s.start, s.end) + ' 小時' : '單次') + '</div>' + (tagHtml(s) ? '<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:4px">' + tagHtml(s) + '</div>' : '') + (s.note ? '<div class="muted" style="font-size:13px;margin-top:2px">' + esc(s.note) + '</div>' : '') + '</div>' +
-      '<span class="num">' + money(s.amount) + '</span><span class="muted" style="font-size:12px">' + (open ? '收起' : '修改') + '</span></div></div>';
+    b += '<div class="swrap' + (ui.swOpen === s.id ? ' open' : '') + '"><button class="swdel" data-a="delshift" data-id="' + s.id + '" aria-label="刪除這一班">刪除</button><div class="dline tap swrow" data-a="dedit" data-id="' + s.id + '" role="button" aria-expanded="' + open + '">' + (c ? kamon(c.mark, 20, 1.6) : '') + '<div style="flex:1"><div style="font-weight:500">' + esc(c ? c.name : '已刪除案件') + (s.manual ? ' <span class="tag">已改金額</span>' : '') + '</div><div class="muted num" style="font-size:14px">' + (s.start != null ? hm(s.start) + '–' + hm(s.end) + ' · ' + hrs(s.start, s.end) + ' 小時' : '單次') + '</div>' + (tagHtml(s) ? '<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:4px">' + tagHtml(s) + '</div>' : '') + (s.note ? '<div class="muted" style="font-size:14.5px;margin-top:2px">' + esc(s.note) + '</div>' : '') + '</div>' +
+      '<span class="num">' + money(s.amount) + '</span><span class="muted" style="font-size:14px">' + (open ? '收起' : '修改') + '</span></div></div>';
     if (open && c) {
       const e = dayEdit, k = dayCalc();
-      b += '<div class="edit" id="dedit"><div class="sl" style="margin-top:0">修改上班時間</div><div style="margin-top:8px">' + timePair('de', e.start, e.end) + '</div><div class="muted" style="font-size:13px;margin-top:12px">選上班或下班，再按 −1／＋1 調整一小時</div><div class="row" style="gap:8px;margin-top:8px"><div class="seg sm" style="width:124px"><button class="' + (e.adj === 's' ? 'on' : '') + '" data-a="dsel" data-v="s">上班</button><button class="' + (e.adj === 's' ? '' : 'on') + '" data-a="dsel" data-v="e">下班</button></div><button class="chip" style="min-width:56px" data-a="dadj" data-v="-60" aria-label="減一小時">−1</button><button class="chip" style="min-width:56px" data-a="dadj" data-v="60" aria-label="加一小時">＋1</button></div>' +
+      b += '<div class="edit" id="dedit"><div class="sl" style="margin-top:0">修改上班時間</div><div style="margin-top:8px">' + timePair('de', e.start, e.end) + '</div><div class="muted" style="font-size:14.5px;margin-top:12px">選上班或下班，再按 −1／＋1 調整一小時</div><div class="row" style="gap:8px;margin-top:8px"><div class="seg sm" style="width:124px"><button class="' + (e.adj === 's' ? 'on' : '') + '" data-a="dsel" data-v="s">上班</button><button class="' + (e.adj === 's' ? '' : 'on') + '" data-a="dsel" data-v="e">下班</button></div><button class="chip" style="min-width:56px" data-a="dadj" data-v="-60" aria-label="減一小時">−1</button><button class="chip" style="min-width:56px" data-a="dadj" data-v="60" aria-label="加一小時">＋1</button></div>' +
         '' +
         '<div id="de-tl">' + timeline(e.start, e.end, c.hourly && c.hourly.dayRate ? c.hourly : null) + '</div>' +
         '' +
-        '<div class="sl">備註</div><input class="field" data-i="de-note" value="' + esc(e.note || '') + '" placeholder="可不填，例如花費" autocomplete="off" style="margin-top:8px" aria-label="備註"><div class="sl">特殊加成</div><div id="de-rt">' + rateBlock('d') + '</div>' + (isCNY(s.date) ? '<div class="muted" style="font-size:13px;margin-top:8px">這天在過年期間，已自動加成 ×' + fx(cnyMult()) + '</div>' : '') +
+        '<div class="sl">備註</div><input class="field" data-i="de-note" value="' + esc(e.note || '') + '" placeholder="可不填，例如花費" autocomplete="off" style="margin-top:8px" aria-label="備註"><div class="sl">特殊加成</div><div id="de-rt">' + rateBlock('d') + '</div>' + (isCNY(s.date) ? '<div class="muted" style="font-size:14.5px;margin-top:8px">這天在過年期間，已自動加成 ×' + fx(cnyMult()) + '</div>' : '') +
         '<div class="sl">本日額外加給</div><div id="de-al">' + allowBlock('d') + '</div>' +
-        '<div class="row" style="gap:8px;margin-top:16px"><span class="muted" style="font-size:13px;flex:1">基本薪資（不對可以直接改）</span>' + moneyIn('de-amt', k.base, '基本薪資', '', 130) + '</div>' +
+        '<div class="row" style="gap:8px;margin-top:16px"><span class="muted" style="font-size:14.5px;flex:1">基本薪資（不對可以直接改）</span>' + moneyIn('de-amt', k.base, '基本薪資', '', 130) + '</div>' +
         '<div class="result"><span class="muted"><span class="rl" id="de-how" style="color:var(--muted)">' + esc(e.manual ? '自己輸入的基本薪資' : howText(c, e.start, e.end)) + '</span><span class="rl" id="de-rate">' + esc(formula(k.base, k.list, k.cm.mult, e.allows)) + '</span></span><span class="serif num" style="font-size:22px;color:var(--red)">NT$ <span id="de-total">' + money(k.cm.amount) + '</span></span></div>' +
         '' +
         '<div style="display:flex;gap:16px;margin-top:14px"><button class="go line" data-a="delshift" data-id="' + s.id + '" style="height:48px;color:var(--red);border-color:var(--red)">刪除這班</button><button class="go" data-a="dsave" style="height:48px">儲存修改</button></div></div>';
     }
   }
-  if (list.length) b += '<div class="muted" style="font-size:13px;margin-top:8px">向左滑動某個班別，可以刪除</div>';
+  if (list.length) b += '<div class="muted" style="font-size:14.5px;margin-top:8px">向左滑動某個班別，可以刪除</div>';
   if (list.length > 1) b += '<div class="between" style="padding:12px 0;border-top:1px solid var(--g2)"><span class="muted">合計</span><span class="serif num" style="font-size:22px;color:var(--red)">NT$ ' + money(sum) + '</span></div>';
   b += '</div>';
   return { label: (d.getMonth() + 1) + '月' + d.getDate() + '日', head, body: b, foot: '<button class="go" data-a="logday" data-d="' + dayDs + '">' + (list.length ? '再排一個班' : '在這天排班') + '</button>' };
@@ -1418,7 +1437,7 @@ function sheetLog() {
   const l0 = ratesFor('', ls.rates, null), one = calcShift(pr.amount, l0, sumAllow(ls.allows)), rl = formula(pr.amount, l0, one.mult, ls.allows);
   for (const ds of dates) { const list = ratesFor(ds, ls.rates, null); if (isCNY(ds)) cny++; total += calcShift(pr.amount, list, sumAllow(ls.allows)).amount; }
   const head = '<div class="between"><div><div class="row" style="margin-left:-12px"><button class="iconbtn" data-a="lprev" aria-label="上個月">' + I.l + '</button><span class="serif" style="font-size:22px">' + y + ' 年 ' + (mo + 1) + ' 月</span><button class="iconbtn" data-a="lnext" aria-label="下個月">' + I.r + '</button></div></div><button class="iconbtn soft" data-a="close" aria-label="關閉">' + I.x + '</button></div>';
-  let b = '<div class="step-t" style="margin-top:6px"><b>1</b><span>選日期</span><span class="muted" style="font-size:12px;font-weight:400;margin-left:auto">可以點很多天</span></div>' +
+  let b = '<div class="step-t" style="margin-top:6px"><b>1</b><span>選日期</span><span class="muted" style="font-size:14px;font-weight:400;margin-left:auto">可以點很多天</span></div>' +
     '<div class="row" style="gap:6px;margin-top:8px"><button class="chip q" data-a="lwd" data-w="0,1,2,3,4">平日</button><button class="chip q" data-a="lwd" data-w="5,6">週末</button><button class="chip q" data-a="lwd" data-w="1,4">二五</button><button class="chip q" data-a="lwd" data-w="0,3">一四</button><button class="chip q" data-a="lclear">清除</button></div>' +
     '<div class="row" style="gap:6px;margin-top:6px"><button class="chip q' + (ls.future ? ' on' : '') + '" data-a="lfut" aria-pressed="' + !!ls.future + '">只選今天之後</button><button class="chip q" data-a="lcopy">照上個月的班</button></div>' +
     '<div class="wk" style="margin-top:6px">' + WD.map(w => '<span>' + w + '</span>').join('') + '</div><div class="cal" style="margin-top:2px">' + calCells(y, mo, { act: 'lday', sel: ls.sel, fresh: ls.fresh, pop: ls.popm }) + '</div>' +
@@ -1433,13 +1452,13 @@ function sheetLog() {
   } else {
     b += '<div style="margin-top:8px">' + timePair('lt', ls.start, ls.end) + '</div>';
   }
-  b += '<div class="result"><span class="muted" style="font-size:13px">' + esc([ls.start != null ? '每班 ' + hrs(ls.start, ls.end) + ' 小時' : '每班', howText(c, ls.start, ls.end)].filter(Boolean).join(' · ')) + '<span class="rl" id="lg-rl">' + esc(rl) + '</span></span><span class="serif num" style="font-size:20px">NT$ <span id="lg-one">' + money(one.amount) + '</span></span></div>' +
+  b += '<div class="result"><span class="muted" style="font-size:14.5px">' + esc([ls.start != null ? '每班 ' + hrs(ls.start, ls.end) + ' 小時' : '每班', howText(c, ls.start, ls.end)].filter(Boolean).join(' · ')) + '<span class="rl" id="lg-rl">' + esc(rl) + '</span></span><span class="serif num" style="font-size:21px">NT$ <span id="lg-one">' + money(one.amount) + '</span></span></div>' +
     '<input class="field" data-i="lg-note" placeholder="備註（可不填，例如花費）" value="' + esc(ls.note || '') + '" style="margin-top:10px" autocomplete="off" aria-label="備註">' +
     '<button class="link" data-a="ladj" aria-expanded="' + ls.adj + '" style="margin-top:4px">' + (ls.adj ? '收起' : '有加給或加倍嗎？（過年、颱風假…）') + '</button>';
   if (ls.adj) b += '<div class="ink"><div class="sl">特殊加成</div>' + rateBlock('l') + '<div class="sl">本日額外加給</div>' + allowBlock('l') +
-    '<div class="muted" style="font-size:13px;margin-top:10px">過年（除夕到初五）會自動加成 ×' + fx(cnyMult()) + '。</div></div>';
+    '<div class="muted" style="font-size:14.5px;margin-top:10px">過年（除夕到初五）會自動加成 ×' + fx(cnyMult()) + '。</div></div>';
   const ok = dates.length && pr.amount > 0;
-  const foot = '<div class="between" style="align-items:baseline;margin-bottom:10px"><span class="muted num" style="font-size:13px">' + dates.length + ' 天' + (cny ? '（含 ' + cny + ' 天過年加成）' : '') + '</span><span class="serif num" style="font-size:24px;color:var(--red)">NT$ <span id="lg-total">' + money(total) + '</span></span></div>' +
+  const foot = '<div class="between" style="align-items:baseline;margin-bottom:10px"><span class="muted num" style="font-size:14.5px">' + dates.length + ' 天' + (cny ? '（含 ' + cny + ' 天過年加成）' : '') + '</span><span class="serif num" style="font-size:24px;color:var(--red)">NT$ <span id="lg-total">' + money(total) + '</span></span></div>' +
     '<button class="go' + (ok ? '' : ' off') + '" data-a="lsave">' + (!dates.length ? '先在上面點選日期' : pr.amount > 0 ? '排入 ' + dates.length + ' 天' : '這個時間還沒有價格') + '</button>';
   return { label: '排班', head, body: b, foot };
 }
@@ -1465,9 +1484,9 @@ function cfFoot() {
 }
 function cycleInner() {
   const cy = cf.cycle; let b = '<div class="seg">' + [['weekly', '每週'], ['biweekly', '每兩週'], ['monthly', '每月'], ['cash', '當天領現']].map(t => '<button class="' + (cy.type === t[0] ? 'on' : '') + '" data-a="cfcyc" data-v="' + t[0] + '">' + t[1] + '</button>').join('') + '</div>';
-  if (cy.type === 'weekly' && cf.payRule) b += '<div class="muted" style="font-size:13px;margin-top:10px">已設定入帳規則：週' + WD[cf.payRule.from] + '到週' + WD[ruleEnd(cf.payRule)] + '的班，' + (cf.payRule.off ? '隔週' : '當週') + '週' + WD[cf.payRule.wd] + '入帳。要修改請回首頁，長按「即將入帳」的案件。</div>';
+  if (cy.type === 'weekly' && cf.payRule) b += '<div class="muted" style="font-size:14.5px;margin-top:10px">已設定入帳規則：週' + WD[cf.payRule.from] + '到週' + WD[ruleEnd(cf.payRule)] + '的班，' + (cf.payRule.off ? '隔週' : '當週') + '週' + WD[cf.payRule.wd] + '入帳。要修改請回首頁，長按「即將入帳」的案件。</div>';
   if (cy.type === 'cash') {
-    b += '<div class="muted" style="font-size:13px;margin-top:10px">當天做完就領現金。班結束後會自動記為已入帳，不會出現在「即將入帳」。如果某天沒領到，可到「更多 → 收款紀錄」取消或改金額。</div>';
+    b += '<div class="muted" style="font-size:14.5px;margin-top:10px">當天做完就領現金。班結束後會自動記為已入帳，不會出現在「即將入帳」。如果某天沒領到，可到「更多 → 收款紀錄」取消或改金額。</div>';
   } else if (cy.type && cy.type !== 'monthly') {
     b += '<div class="row" style="gap:5px;margin-top:10px;justify-content:space-between">' + WD.map((w, i) => '<button class="pl wd' + (cy.weekday === i ? ' on' : '') + '" data-a="cfwd" data-v="' + i + '" aria-label="週' + w + '">' + w + '</button>').join('') + '</div>';
     if (cy.type === 'biweekly') {
@@ -1482,7 +1501,7 @@ function cycleInner() {
 function cardHtml() {
   return '<div class="card" style="margin-top:4px"><div class="between"><span class="k" style="color:' + (cf.sourceId ? '#E07A7E' : '#9E978B') + '">' + (cf.sourceId ? esc(sourceName(cf.sourceId)) : '還沒選派案來源') + '</span><span style="color:#E6E0D6">' + kamon(cf.mark, 24, 1.5) + '</span></div>' +
     '<label class="sr" for="cfn">個案名稱</label><input id="cfn" class="cname" data-i="cf-name" value="' + esc(cf.name) + '" placeholder="個案名稱" autocomplete="off">' +
-    '<div class="between num" id="cffoot" style="font-size:12px;color:#E6E0D6;gap:8px">' + cfFoot() + '</div></div>';
+    '<div class="between num" id="cffoot" style="font-size:14px;color:#E6E0D6;gap:8px">' + cfFoot() + '</div></div>';
 }
 
 function sheetCase() {
@@ -1500,11 +1519,11 @@ function sheetCase() {
       stp(2, '時薪', 'hourly') +
       '<div class="box"><div class="hrr"><span class="hl">日間</span>' + timePair('hd', h.dayStart, h.dayEnd, '日間開始', '日間結束') + moneyIn('hr-d', h.dayRate, '日間時薪', ' step="10"', 0, '元/時') + '</div>' +
       '' +
-      '<div class="hrr" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--g3)"><span class="hl">夜間</span><span class="muted num" style="text-align:center;font-size:16px">' + hm(h.dayEnd) + ' 到 ' + hm(h.dayStart) + '</span>' + moneyIn('hr-n', h.nightRate, '夜間時薪', ' step="10"', 0, '元/時') + '</div></div>' +
+      '<div class="hrr" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--g3)"><span class="hl">夜間</span><span class="muted num" style="text-align:center;font-size:17px">' + hm(h.dayEnd) + ' 到 ' + hm(h.dayStart) + '</span>' + moneyIn('hr-n', h.nightRate, '夜間時薪', ' step="10"', 0, '元/時') + '</div></div>' +
       stp(3, '工作時間', 'work') +
       '<div class="pills" style="margin-top:8px">' + cf.presets.map(p => '<button class="chip' + (!cf._wk && p.start === cf.work.start && p.end === cf.work.end ? ' on' : '') + '" data-a="cfwork" data-s="' + p.start + '" data-e="' + p.end + '">' + hm(p.start) + '–' + hm(p.end) + '</button>').join('') + '<button class="chip' + (cf._wk ? ' on' : ' dash') + '" data-a="cfwk" aria-expanded="' + !!cf._wk + '">編輯工作時間</button></div>' +
       (cf._wk ? '<div class="ink" style="margin-top:10px">' + timePair('wk', cf.work.start, cf.work.end) + timeline(cf.work.start, cf.work.end, h.dayRate || h.nightRate ? h : null) + '</div>' : '') +
-      '<div class="result"><span class="muted" style="font-size:12px">' + esc([hm(cf.work.start) + '–' + hm(cf.work.end), hrs(cf.work.start, cf.work.end) + ' 小時', howText(cf, cf.work.start, cf.work.end)].filter(Boolean).join(' · ')) + '</span><span class="serif num" style="font-size:22px;color:var(--red)">NT$ ' + money(priceFor(cf, cf.work.start, cf.work.end).amount) + '</span></div>';
+      '<div class="result"><span class="muted" style="font-size:14px">' + esc([hm(cf.work.start) + '–' + hm(cf.work.end), hrs(cf.work.start, cf.work.end) + ' 小時', howText(cf, cf.work.start, cf.work.end)].filter(Boolean).join(' · ')) + '</span><span class="serif num" style="font-size:22px;color:var(--red)">NT$ ' + money(priceFor(cf, cf.work.start, cf.work.end).amount) + '</span></div>';
   } else {
     const ot = cf.onceTime || { start: null, end: null };
     b += '<div class="row" style="gap:10px;margin-top:14px"><span class="muted" style="flex:1">每次金額</span>' + moneyIn('cf-once', cf.once, '單次金額', ' step="100"', 150) + '</div>' +
@@ -1526,10 +1545,10 @@ function sheetCase() {
 /* 派案來源 */
 function sheetSources() {
   let b = '<div style="margin-top:8px">';
-  if (!db.sources.length) b += '<div class="muted" style="font-size:13px">還沒有來源</div>';
+  if (!db.sources.length) b += '<div class="muted" style="font-size:14.5px">還沒有來源</div>';
   for (const s of db.sources) {
     const n = db.cases.filter(c => c.sourceId === s.id).length;
-    b += '<div class="dline"><input class="field" style="flex:1" data-i="src-name" data-id="' + s.id + '" value="' + esc(s.name) + '" aria-label="來源名稱"><span class="muted" style="font-size:12px;width:52px;text-align:right">' + n + ' 個案件</span>' +
+    b += '<div class="dline"><input class="field" style="flex:1" data-i="src-name" data-id="' + s.id + '" value="' + esc(s.name) + '" aria-label="來源名稱"><span class="muted" style="font-size:14px;width:52px;text-align:right">' + n + ' 個案件</span>' +
       '<button class="iconbtn" data-a="delsrc" data-id="' + s.id + '" aria-label="刪除 ' + esc(s.name) + '">' + I.x + '</button></div>';
   }
   b += '</div>';
@@ -1538,26 +1557,26 @@ function sheetSources() {
 
 /* 費率設定 */
 function sheetRates() {
-  let b = '<p class="muted" style="font-size:13px;margin-top:4px">這裡是各種加成的預設名稱與倍率，月曆點某一天、排班或案件裡都能選用，也能當場改倍率。多個加成一起用時會<b style="color:var(--ink)">相加</b>：過年 ×2 ＋ 出國 ×1.5 ＝ ×2.5。</p><div style="margin-top:4px">';
+  let b = '<p class="muted" style="font-size:14.5px;margin-top:4px">這裡是各種加成的預設名稱與倍率，月曆點某一天、排班或案件裡都能選用，也能當場改倍率。多個加成一起用時會<b style="color:var(--ink)">相加</b>：過年 ×2 ＋ 出國 ×1.5 ＝ ×2.5。</p><div style="margin-top:4px">';
   for (const r of db.settings.rates) {
-    b += '<div class="dline"><div style="flex:1;min-width:0"><input class="field" data-i="rt-name" data-id="' + r.id + '" value="' + esc(r.name) + '" aria-label="費率名稱">' + (r.auto ? '<div class="muted" style="font-size:11px;margin-top:4px">除夕到初五自動套用</div>' : '') + '</div>' +
+    b += '<div class="dline"><div style="flex:1;min-width:0"><input class="field" data-i="rt-name" data-id="' + r.id + '" value="' + esc(r.name) + '" aria-label="費率名稱">' + (r.auto ? '<div class="muted" style="font-size:13px;margin-top:4px">除夕到初五自動套用</div>' : '') + '</div>' +
       '<label class="mbox" style="width:92px;flex-shrink:0"><input class="money" type="number" inputmode="decimal" step="0.1" min="0.1" data-i="rt-mult" data-id="' + r.id + '" value="' + r.mult + '" aria-label="' + esc(r.name) + ' 倍數"><span>倍</span></label>' +
       (r.auto ? '<span style="width:44px;flex-shrink:0"></span>' : '<button class="iconbtn" data-a="delrate" data-id="' + r.id + '" aria-label="刪除 ' + esc(r.name) + '">' + I.x + '</button>') + '</div>';
   }
-  b += '</div><p class="muted" style="font-size:12px;margin-top:12px">修改倍數只影響之後排的班，已經排好的班不會變。每日額外加給（伙食、交通、住宿費）在每個案件裡設定。</p>';
+  b += '</div><p class="muted" style="font-size:14px;margin-top:12px">修改倍數只影響之後排的班，已經排好的班不會變。每日額外加給（伙食、交通、住宿費）在每個案件裡設定。</p>';
   return { label: '特殊加成設定', head: headRow('', '特殊加成設定'), body: b, foot: '<div class="row" style="gap:8px"><input class="field" id="newrate" placeholder="新增加成，例如 國定假日" autocomplete="off"><label class="mbox" style="width:92px;flex-shrink:0"><input class="money" id="newratem" type="number" inputmode="decimal" step="0.1" min="0.1" value="2" aria-label="倍數"><span>倍</span></label><button class="pl on" data-a="rateadd" style="min-height:44px">新增</button></div>' };
 }
 
 /* 收款紀錄 */
 function sheetPayments() {
-  let b = '<div class="muted" style="font-size:12px">可修改實際入帳金額；按 × 就是取消這筆入帳。</div><div style="margin-top:6px">';
+  let b = '<div class="muted" style="font-size:14px">可修改實際入帳金額；按 × 就是取消這筆入帳。</div><div style="margin-top:6px">';
   const list = db.payments.slice().sort((a, c) => a.payDate < c.payDate ? 1 : -1).slice(0, 300);
   if (!list.length) b += blank('還沒有入帳紀錄', '', '', true);
   let last = '';
   for (const p of list) {
     const c = caseById(p.caseId), k = p.payDate.slice(0, 7);
     if (k !== last) { b += '<div class="cap muted" style="margin-top:16px">' + k.replace('-', ' 年 ') + ' 月</div>'; last = k; }
-    b += '<div class="dline">' + (c ? kamon(c.mark, 18, 1.8) : '') + '<div style="flex:1"><div style="font-weight:500">' + esc(c ? c.name : '已刪除案件') + '</div><div class="muted num" style="font-size:12px">' + md(p.payDate) + (p.cash ? ' 當天領現' : ' 撥款') + '</div></div>' +
+    b += '<div class="dline">' + (c ? kamon(c.mark, 18, 1.8) : '') + '<div style="flex:1"><div style="font-weight:500">' + esc(c ? c.name : '已刪除案件') + '</div><div class="muted num" style="font-size:14px">' + md(p.payDate) + (p.cash ? ' 當天領現' : ' 撥款') + '</div></div>' +
       '<input class="money" style="width:104px" type="number" inputmode="numeric" data-i="pay-amt" data-id="' + p.id + '" value="' + p.amount + '" aria-label="入帳金額"><button class="iconbtn" data-a="delpay" data-id="' + p.id + '" aria-label="取消這筆入帳">' + I.x + '</button></div>';
   }
   return { label: '收款紀錄', head: headRow('', '收款紀錄'), body: b + '</div>' };
@@ -1565,25 +1584,25 @@ function sheetPayments() {
 
 /* 備份 */
 function sheetBackup() {
-  let b = '<p class="muted" style="font-size:13px;margin-top:4px">目前有 ' + db.cases.length + ' 個案件、' + db.shifts.length + ' 班、' + db.payments.length + ' 筆入帳。</p>' +
+  let b = '<p class="muted" style="font-size:14.5px;margin-top:4px">目前有 ' + db.cases.length + ' 個案件、' + db.shifts.length + ' 班、' + db.payments.length + ' 筆入帳。</p>' +
     '<div class="sec"><div class="lbr"><span class="cap">備份到手機或電腦</span>' + ib('bkwhy') + '</div>' + ibox('bkwhy') + '</div><div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">' +
     '<button class="go" data-a="expjson">下載備份檔</button><button class="go line" data-a="copyjson">複製備份內容</button><button class="go line" data-a="expcsv">下載班表 CSV（可用 Excel 開啟）</button></div>';
-  if (bk && bk.text) b += '<textarea class="field ink" style="height:120px;margin-top:10px;font-size:11px" readonly aria-label="備份內容">' + esc(bk.text) + '</textarea><div class="muted" style="font-size:12px;margin-top:4px">如果無法自動複製，請長按上面的文字全選複製。</div>';
+  if (bk && bk.text) b += '<textarea class="field ink" style="height:120px;margin-top:10px;font-size:13px" readonly aria-label="備份內容">' + esc(bk.text) + '</textarea><div class="muted" style="font-size:14px;margin-top:4px">如果無法自動複製，請長按上面的文字全選複製。</div>';
   b += '<div class="sec cap">從備份檔還原</div><label class="go line" style="margin-top:10px;cursor:pointer">選擇備份檔<input type="file" accept=".json,application/json" data-i="impfile" style="display:none"></label>';
   if (bk && bk.err) b += '<div class="err">' + esc(bk.err) + '</div>';
   if (bk && bk.data) {
     const d = bk.data;
-    b += '<div class="box ink"><div class="serif" style="font-size:18px">準備匯入</div><div class="muted num" style="font-size:13px;margin-top:4px">' + d.cases.length + ' 個案件、' + d.shifts.length + ' 班、' + d.payments.length + ' 筆入帳' + (d.shifts.length ? '，' + d.shifts.reduce((a, s) => s.date < a ? s.date : a, '9999') + ' 至 ' + d.shifts.reduce((a, s) => s.date > a ? s.date : a, '0000') : '') + '</div>' +
-      '<div style="display:flex;gap:8px;margin-top:12px"><button class="go" data-a="impmerge" style="height:48px">加進現有資料</button><button class="go line" data-a="impreplace" style="height:48px">取代現有資料</button></div><div class="muted" style="font-size:13px;margin-top:8px">「加進現有資料」不會刪掉你現在的紀錄，重複的班會略過。</div></div>';
+    b += '<div class="box ink"><div class="serif" style="font-size:19px">準備匯入</div><div class="muted num" style="font-size:14.5px;margin-top:4px">' + d.cases.length + ' 個案件、' + d.shifts.length + ' 班、' + d.payments.length + ' 筆入帳' + (d.shifts.length ? '，' + d.shifts.reduce((a, s) => s.date < a ? s.date : a, '9999') + ' 至 ' + d.shifts.reduce((a, s) => s.date > a ? s.date : a, '0000') : '') + '</div>' +
+      '<div style="display:flex;gap:8px;margin-top:12px"><button class="go" data-a="impmerge" style="height:48px">加進現有資料</button><button class="go line" data-a="impreplace" style="height:48px">取代現有資料</button></div><div class="muted" style="font-size:14.5px;margin-top:8px">「加進現有資料」不會刪掉你現在的紀錄，重複的班會略過。</div></div>';
   }
   b += '<div class="sec"><div class="lbr"><span class="cap">匯入過去的班表（CSV）</span>' + ib('csvhelp') + '</div>' + ibox('csvhelp') + '</div><div style="display:flex;flex-direction:column;gap:8px;margin-top:10px"><label class="go line" style="cursor:pointer">選擇班表 CSV 檔<input type="file" accept=".csv,text/csv,.txt" data-i="csvfile" style="display:none"></label><button class="go line" data-a="csvtpl">下載範本</button><button class="go line" data-a="csvprompt">複製給 Gemini 的指令</button></div>';
-  if (bk && bk.prompt) b += '<textarea class="field ink" style="height:140px;margin-top:10px;font-size:12px" readonly aria-label="給 Gemini 的指令">' + esc(bk.prompt) + '</textarea><div class="muted" style="font-size:12px;margin-top:4px">如果無法自動複製，請長按上面的文字全選複製，貼給 Gemini，再附上你的班表。</div>';
+  if (bk && bk.prompt) b += '<textarea class="field ink" style="height:140px;margin-top:10px;font-size:14px" readonly aria-label="給 Gemini 的指令">' + esc(bk.prompt) + '</textarea><div class="muted" style="font-size:14px;margin-top:4px">如果無法自動複製，請長按上面的文字全選複製，貼給 Gemini，再附上你的班表。</div>';
   if (bk && bk.csvErr) b += '<div class="err">' + esc(bk.csvErr) + '</div>';
   if (bk && bk.csv) {
     const p = bk.csv, nm = Object.keys(p.names);
-    b += '<div class="box ink"><div class="serif" style="font-size:18px">準備匯入班表</div><div class="muted num" style="font-size:13px;margin-top:4px">' + p.rows.length + ' 班 · ' + nm.length + ' 個案件 · ' + p.min + ' 至 ' + p.max + '</div>' +
-      '<div style="font-size:13px;margin-top:8px">' + nm.map(n => esc(n) + '（' + p.names[n].n + ' 班' + (p.names[n].isNew ? '，新案件' : '') + '）').join('、') + '</div>' +
-      (p.noPrice ? '<div class="muted" style="font-size:13px;margin-top:6px">' + p.noPrice + ' 班沒有填基本薪資，會依案件設定計算；新案件則為 0 元。</div>' : '') +
+    b += '<div class="box ink"><div class="serif" style="font-size:19px">準備匯入班表</div><div class="muted num" style="font-size:14.5px;margin-top:4px">' + p.rows.length + ' 班 · ' + nm.length + ' 個案件 · ' + p.min + ' 至 ' + p.max + '</div>' +
+      '<div style="font-size:14.5px;margin-top:8px">' + nm.map(n => esc(n) + '（' + p.names[n].n + ' 班' + (p.names[n].isNew ? '，新案件' : '') + '）').join('、') + '</div>' +
+      (p.noPrice ? '<div class="muted" style="font-size:14.5px;margin-top:6px">' + p.noPrice + ' 班沒有填基本薪資，會依案件設定計算；新案件則為 0 元。</div>' : '') +
       (p.errors.length ? '<div class="err" style="margin-top:8px">有 ' + p.errors.length + ' 列讀不懂，會略過：<br>' + p.errors.slice(0, 5).map(esc).join('<br>') + (p.errors.length > 5 ? '<br>…' : '') + '</div>' : '') +
       '<div style="display:flex;gap:8px;margin-top:12px"><button class="go" data-a="csvgo" style="height:48px">確認匯入</button><button class="go line" data-a="csvno" style="height:48px">取消</button></div></div>';
   }
@@ -1623,27 +1642,27 @@ function sheetPayEdit() {
   if (!pe.tab) {
     const list = periodShifts(c, p), rg = periodRange(c, p), nx = nextPayDate(c, p), nxs = nx ? ymd(nx) : '';
     let inA = 0, inN = 0, outA = 0, outN = 0; const outD = [];
-    b += '<div class="between" style="margin-top:14px;align-items:baseline"><span class="sl" style="margin-top:0">' + md(pe.date) + '（' + wdn(pe.date) + '）入帳</span><span class="muted" style="font-size:13px">' + md(rg.s) + '–' + md(rg.e) + '</span></div>' +
-      '<div class="lbr" style="margin-top:4px"><span class="muted" style="font-size:13px">有核定的班打勾，沒核定的取消勾選</span>' + ib('pmove') + '</div>' + ibox('pmove') + '<div style="margin-top:8px">';
+    b += '<div class="between" style="margin-top:14px;align-items:baseline"><span class="sl" style="margin-top:0">' + md(pe.date) + '（' + wdn(pe.date) + '）入帳</span><span class="muted" style="font-size:14.5px">' + md(rg.s) + '–' + md(rg.e) + '</span></div>' +
+      '<div class="lbr" style="margin-top:4px"><span class="muted" style="font-size:14.5px">有核定的班打勾，沒核定的取消勾選</span>' + ib('pmove') + '</div>' + ibox('pmove') + '<div style="margin-top:8px">';
     if (!list.length) b += blank('這次沒有要入帳的班', '', '', true);
     for (const s of list) {
       const out = !!pe.out[s.id]; if (out) { outA += s.amount; outN++; outD.push(md(s.date)); } else { inA += s.amount; inN++; }
       const came = s.payOn === pe.date && (s.date < rg.s || s.date > rg.e);
       b += '<button class="pe' + (out ? ' out' : '') + '" data-a="petog" data-id="' + s.id + '" aria-pressed="' + !out + '" aria-label="' + md(s.date) + ' ' + (out ? '移到下次入帳' : '本次入帳') + '"><span class="chk' + (out ? '' : ' done') + '">' + (out ? '' : I.chk) + '</span>' +
-        '<span class="pd" style="width:60px"><b class="serif num" style="font-size:19px;font-weight:300;line-height:1.1;display:block">' + md(s.date) + '</b><span class="muted" style="font-size:12px">' + wdn(s.date) + '</span></span>' +
-        '<span style="flex:1;min-width:0"><span class="muted num" style="font-size:13px;display:block">' + (s.start != null ? hm(s.start) + '–' + hm(s.end) : '單次') + '</span>' + (came ? '<span class="tag" style="margin-top:2px">上次移來</span>' : '') + (out ? '<span class="tag red" style="margin-top:2px">→ ' + (nx ? md(nxs) : '下次') + '</span>' : '') + '</span>' +
+        '<span class="pd" style="width:60px"><b class="serif num" style="font-size:20px;font-weight:300;line-height:1.1;display:block">' + md(s.date) + '</b><span class="muted" style="font-size:14px">' + wdn(s.date) + '</span></span>' +
+        '<span style="flex:1;min-width:0"><span class="muted num" style="font-size:14.5px;display:block">' + (s.start != null ? hm(s.start) + '–' + hm(s.end) : '單次') + '</span>' + (came ? '<span class="tag" style="margin-top:2px">上次移來</span>' : '') + (out ? '<span class="tag red" style="margin-top:2px">→ ' + (nx ? md(nxs) : '下次') + '</span>' : '') + '</span>' +
         '<span class="amt num">' + money(s.amount) + '</span></button>';
     }
     b += '</div>';
-    if (list.length) b += '<div class="result" style="margin-top:14px"><span><span style="font-weight:500">本次入帳</span> <span class="muted num" style="font-size:13px">' + inN + ' 班</span></span><span class="serif num" style="font-size:22px;color:var(--red)">NT$ ' + money(inA) + '</span></div>';
-    if (outN) b += '<div class="box ink"><div style="font-weight:500">這 ' + outN + ' 天沒核定</div><div class="muted" style="font-size:13px;margin-top:4px">' + esc(outD.join('、')) + ' · NT$ ' + money(outA) + '<br>' + (nx ? '確認移到下一次（' + md(nxs) + ' ' + wdn(nxs) + '）一起入帳嗎？' : '') + '</div></div>';
+    if (list.length) b += '<div class="result" style="margin-top:14px"><span><span style="font-weight:500">本次入帳</span> <span class="muted num" style="font-size:14.5px">' + inN + ' 班</span></span><span class="serif num" style="font-size:22px;color:var(--red)">NT$ ' + money(inA) + '</span></div>';
+    if (outN) b += '<div class="box ink"><div style="font-weight:500">這 ' + outN + ' 天沒核定</div><div class="muted" style="font-size:14.5px;margin-top:4px">' + esc(outD.join('、')) + ' · NT$ ' + money(outA) + '<br>' + (nx ? '確認移到下一次（' + md(nxs) + ' ' + wdn(nxs) + '）一起入帳嗎？' : '') + '</div></div>';
     foot = outN && nx ? '<button class="go" data-a="pesave">確認，' + outN + ' 班移到 ' + md(nxs) + ' 一起入帳</button>' : '<button class="go line" data-a="close">' + (list.length ? '沒有調整' : '關閉') + '</button>';
   } else {
     const r = pe.rule, bb = ruleEnd(r), ok = ruleOk(r), cur = ruleOf(c);
     const same = c.cycle.type === 'weekly' && cur.from === r.from && cur.off === r.off && cur.wd === r.wd;
     const nowTxt = c.payRule ? ruleText(c.payRule) : c.cycle.type === 'weekly' ? '每週' + WD[c.cycle.weekday] + '入帳（計算週' + WD[c.cycle.weekday] + '到週' + WD[(c.cycle.weekday + 6) % 7] + '的班）' : cycleText(c).replace(' · ', '，');
-    b += '<div class="box" style="margin-top:14px"><div class="muted" style="font-size:13px">目前的規則</div><div style="font-weight:500;margin-top:2px">' + esc(nowTxt) + '</div></div>' +
-      (c.cycle.type !== 'weekly' ? '<div class="muted" style="font-size:13px;margin-top:8px">這個案件目前不是每週入帳，套用後會改成每週入帳。</div>' : '') +
+    b += '<div class="box" style="margin-top:14px"><div class="muted" style="font-size:14.5px">目前的規則</div><div style="font-weight:500;margin-top:2px">' + esc(nowTxt) + '</div></div>' +
+      (c.cycle.type !== 'weekly' ? '<div class="muted" style="font-size:14.5px;margin-top:8px">這個案件目前不是每週入帳，套用後會改成每週入帳。</div>' : '') +
       '<div class="sec" style="margin-top:20px">' + lbr('計算哪幾天的班', 'prange') +
       '<div class="wrow"><span class="muted">從</span>' + wdRow('pefrom', r.from) + '</div>' +
       '<div class="wrow"><span class="muted">到</span>' + wdRow('peto', bb) + '</div></div>' +
@@ -1651,7 +1670,7 @@ function sheetPayEdit() {
       '<div class="seg"><button class="' + (r.off ? '' : 'on') + '" data-a="peoff" data-v="0"' + (bb === 6 ? ' disabled style="opacity:.4"' : '') + '>當週</button><button class="' + (r.off ? 'on' : '') + '" data-a="peoff" data-v="1">隔週</button></div>' +
       '<div class="wrow"><span class="muted"></span>' + wdRow('pewd', r.wd, i => !r.off && i <= bb) + '</div></div>' +
       '<div class="pvw">' + (ok ? rulePreview(r) : '撥款日要在工作區間之後') + '</div>' +
-      '<div class="muted" style="font-size:13px;margin-top:10px">已入帳的紀錄不會變；還沒入帳的班會依新規則重新計算（手動移動過的班會回到規則的日期）。</div>' +
+      '<div class="muted" style="font-size:14.5px;margin-top:10px">已入帳的紀錄不會變；還沒入帳的班會依新規則重新計算（手動移動過的班會回到規則的日期）。</div>' +
       (c.payRule ? '<button class="link" data-a="perule" data-clear="1" style="margin-top:6px">清除自訂規則，改回每週' + WD[c.cycle.weekday] + '入帳</button>' : '');
     foot = '<button class="go' + (ok && !same ? '' : ' off') + '" data-a="perule">' + (!ok ? '撥款日要在工作區間之後' : same ? '規則沒有變更' : '確認，這個案件之後都套用此規則') + '</button>';
   }
@@ -1737,11 +1756,11 @@ function scopeDetailHtml(oc, nc, today) {
   }
   const byDate = (a, b) => (a.s.date < b.s.date ? -1 : a.s.date > b.s.date ? 1 : a.s.start - b.s.start);
   const tot = a => a.reduce((t, x) => t + x.to - x.s.amount, 0);
-  const row = x => '<div style="display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:6px 0;border-bottom:1px solid var(--g2)"><span>' + esc(x.s.date.replace(/-/g, '/')) + '（' + WD[wd0(pd(x.s.date))] + '）<span class="muted"> ' + hm(x.s.start) + '–' + hm(x.s.end) + '</span></span><span class="num" style="white-space:nowrap">' + money(x.s.amount) + ' → ' + money(x.to) + ' <span class="muted">(' + sgn(x.to - x.s.amount) + ')</span></span></div>';
-  const grp = (t, a) => '<div style="margin-top:12px;font-size:13px;font-weight:600">' + t + '：' + (a.length ? a.length + ' 班，合計 ' + sgn(tot(a)) : '沒有班的金額會變動') + '</div>' + (a.length ? '<div style="max-height:26vh;overflow:auto;-webkit-overflow-scrolling:touch">' + a.sort(byDate).map(row).join('') + '</div>' : '');
-  return '<div class="box" style="margin-top:10px;font-size:13px"><b>修改了什麼</b><ul style="margin:6px 0 0;padding-left:18px">' + changeLines(oc, nc).map(l => '<li>' + esc(l) + '</li>').join('') + '</ul></div>' +
+  const row = x => '<div style="display:flex;justify-content:space-between;gap:8px;font-size:14.5px;padding:6px 0;border-bottom:1px solid var(--g2)"><span>' + esc(x.s.date.replace(/-/g, '/')) + '（' + WD[wd0(pd(x.s.date))] + '）<span class="muted"> ' + hm(x.s.start) + '–' + hm(x.s.end) + '</span></span><span class="num" style="white-space:nowrap">' + money(x.s.amount) + ' → ' + money(x.to) + ' <span class="muted">(' + sgn(x.to - x.s.amount) + ')</span></span></div>';
+  const grp = (t, a) => '<div style="margin-top:12px;font-size:14.5px;font-weight:600">' + t + '：' + (a.length ? a.length + ' 班，合計 ' + sgn(tot(a)) : '沒有班的金額會變動') + '</div>' + (a.length ? '<div style="max-height:26vh;overflow:auto;-webkit-overflow-scrolling:touch">' + a.sort(byDate).map(row).join('') + '</div>' : '');
+  return '<div class="box" style="margin-top:10px;font-size:14.5px"><b>修改了什麼</b><ul style="margin:6px 0 0;padding-left:18px">' + changeLines(oc, nc).map(l => '<li>' + esc(l) + '</li>').join('') + '</ul></div>' +
     grp('今天（' + md(today) + '）之前', past) + grp('今天起', fut) +
-    (skip ? '<div class="muted" style="font-size:12px;margin-top:10px">另有 ' + skip + ' 班是你手動改過金額的，不會被更動。</div>' : '');
+    (skip ? '<div class="muted" style="font-size:14px;margin-top:10px">另有 ' + skip + ' 班是你手動改過金額的，不會被更動。</div>' : '');
 }
 
 /* 補排過去的班：撥款日已過的，問是不是早就領過了 */
@@ -2381,6 +2400,7 @@ window.addEventListener('scroll', onScroll, { passive: true });
   document.addEventListener('click', function (e) {
     const t = e.target.closest ? e.target.closest('.tpick') : null; if (!t) return;
     const i = t.querySelector('input'); if (!i) return;
+    if (e.target === i) return; /* iOS：手指直接點到 input，交給系統開滾輪 */
     if (moved || Date.now() - lastScroll < 350) { moved = false; return; }
     if (i.showPicker) { try { i.showPicker(); return; } catch (x) {} }
     try { i.focus(); } catch (x) {}
